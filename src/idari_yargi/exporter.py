@@ -111,17 +111,72 @@ def build_rag_chunks(
     return all_chunks
 
 
+def _write_jsonl_github_safe(
+    exports_dir: Path,
+    base_name: str,
+    lines: List[str],
+    max_bytes: int = 35 * 1024 * 1024,
+) -> List[Path]:
+    """
+    JSONL çıktılarını GitHub'ın 50 MB uyarı / 100 MB ret sınırının altında tutar.
+    Toplam boyut max_bytes altındaysa tek `<base_name>.jsonl`, üzerindeyse
+    `<base_name>_part_001.jsonl`, `<base_name>_part_002.jsonl` şeklinde böler.
+    """
+    single_path = exports_dir / f"{base_name}.jsonl"
+    for old_shard in exports_dir.glob(f"{base_name}_part_*.jsonl"):
+        old_shard.unlink(missing_ok=True)
+
+    encoded_lines = [(ln + "\n").encode("utf-8") for ln in lines]
+    total_size = sum(len(b) for b in encoded_lines)
+
+    if total_size <= max_bytes:
+        with single_path.open("wb") as f:
+            for b in encoded_lines:
+                f.write(b)
+        return [single_path]
+
+    # Tekil dosya limiti aşıyorsa temizle ve parçalara böl
+    single_path.unlink(missing_ok=True)
+    written: List[Path] = []
+    part_idx = 1
+    current_bytes = 0
+    current_buf: List[bytes] = []
+
+    for b in encoded_lines:
+        if current_buf and (current_bytes + len(b) > max_bytes):
+            part_path = exports_dir / f"{base_name}_part_{part_idx:03d}.jsonl"
+            with part_path.open("wb") as f:
+                for item in current_buf:
+                    f.write(item)
+            written.append(part_path)
+            part_idx += 1
+            current_buf = []
+            current_bytes = 0
+        current_buf.append(b)
+        current_bytes += len(b)
+
+    if current_buf:
+        part_path = exports_dir / f"{base_name}_part_{part_idx:03d}.jsonl"
+        with part_path.open("wb") as f:
+            for item in current_buf:
+                f.write(item)
+        written.append(part_path)
+
+    return written
+
+
 def export_all_datasets(
     repo: DecisionRepository,
     *,
     chunk_size: int = 1200,
     chunk_overlap: int = 180,
-) -> Dict[str, Path | int]:
+    max_jsonl_bytes: int = 35 * 1024 * 1024,
+) -> Dict[str, Path | int | List[Path]]:
     """
-    Tüm kararları derleyip exports/ altına 5 standart çıktı üretir:
-    - kararlar.jsonl
+    Tüm kararları derleyip exports/ altına standart çıktıları üretir:
+    - kararlar.jsonl (veya >35 MB ise kararlar_part_001.jsonl...)
     - kararlar.csv (UTF-8 BOM, Excel uyumlu)
-    - rag_chunks.jsonl
+    - rag_chunks.jsonl (veya >35 MB ise rag_chunks_part_001.jsonl...)
     - emsal_kararlar.json
     - catalog.json
     """
@@ -130,11 +185,14 @@ def export_all_datasets(
     exports_dir = repo.exports_dir
     exports_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. kararlar.jsonl
-    jsonl_path = exports_dir / "kararlar.jsonl"
-    with jsonl_path.open("w", encoding="utf-8") as f:
-        for rec in records:
-            f.write(json.dumps(rec.model_dump(mode="json"), ensure_ascii=False) + "\n")
+    # 1. kararlar.jsonl (GitHub-safe otomatik parçalama)
+    record_lines = [
+        json.dumps(rec.model_dump(mode="json"), ensure_ascii=False) for rec in records
+    ]
+    jsonl_paths = _write_jsonl_github_safe(
+        exports_dir, "kararlar", record_lines, max_bytes=max_jsonl_bytes
+    )
+    jsonl_path = jsonl_paths[0]
 
     # 2. kararlar.csv (UTF-8-SIG -> Türkçe karakterler Excel'de bozulmaz)
     csv_path = exports_dir / "kararlar.csv"
@@ -193,12 +251,13 @@ def export_all_datasets(
                 }
             )
 
-    # 3. rag_chunks.jsonl
+    # 3. rag_chunks.jsonl (GitHub-safe otomatik parçalama)
     chunks = build_rag_chunks(records, chunk_size=chunk_size, chunk_overlap=chunk_overlap)
-    chunks_path = exports_dir / "rag_chunks.jsonl"
-    with chunks_path.open("w", encoding="utf-8") as f:
-        for ch in chunks:
-            f.write(json.dumps(ch.model_dump(mode="json"), ensure_ascii=False) + "\n")
+    chunk_lines = [json.dumps(ch.model_dump(mode="json"), ensure_ascii=False) for ch in chunks]
+    chunks_paths = _write_jsonl_github_safe(
+        exports_dir, "rag_chunks", chunk_lines, max_bytes=max_jsonl_bytes
+    )
+    chunks_path = chunks_paths[0]
 
     # 4. emsal_kararlar.json
     precedents = [r for r in records if r.emsal.emsal_mi]
@@ -244,6 +303,12 @@ def export_all_datasets(
         "toplam_rag_chunk": len(chunks),
         "toplam_emsal_karar": len(precedents),
         "toplam_kelime": sum(r.kelime_sayisi for r in records),
+        "export_dosyalari": {
+            "kararlar_jsonl": [p.name for p in jsonl_paths],
+            "rag_chunks_jsonl": [p.name for p in chunks_paths],
+            "kararlar_csv": csv_path.name,
+            "emsal_kararlar_json": emsal_path.name,
+        },
         "mahkeme_dagilimi": dict(by_court.most_common()),
         "daire_dagilimi": dict(by_chamber.most_common()),
         "yil_dagilimi": dict(sorted(by_year.items(), reverse=True)),

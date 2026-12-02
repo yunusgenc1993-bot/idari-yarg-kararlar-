@@ -267,3 +267,41 @@ async def test_local_bm25_search_and_hybrid_evaluator(tmp_path: Path) -> None:
     assert "Bağlayıcı İçtihatları Birleştirme Kurulu" in report.markdown_rapor
 
 
+def test_github_safe_jsonl_sharding_and_crawler_state(tmp_path: Path) -> None:
+    from idari_yargi.timed_crawler import load_crawler_state, save_crawler_state
+
+    repo = DecisionRepository(tmp_path / "data")
+    for idx in range(3):
+        raw = RawDecisionPayload(
+            kaynak="bedesten",
+            kaynak_belge_id=f"doc-{idx}",
+            mahkeme="Danıştay",
+            daire="3. Daire",
+            esas_no=f"2025/{100 + idx}",
+            karar_no=f"2026/{200 + idx}",
+            karar_tarihi_raw="10.02.2026",
+            metin=SAMPLE_IDDK_TEXT,
+        )
+        repo.save(enrich_decision(raw))
+
+    # Küçük limit ile otomatik parçalamayı doğrula
+    export_all_datasets(repo, max_jsonl_bytes=2500)
+    shards = sorted((tmp_path / "data/exports").glob("kararlar_part_*.jsonl"))
+    assert len(shards) >= 2
+    assert not (tmp_path / "data/exports/kararlar.jsonl").exists()
+
+    catalog = json.loads((tmp_path / "data/exports/catalog.json").read_text(encoding="utf-8"))
+    assert len(catalog["export_dosyalari"]["kararlar_jsonl"]) == len(shards)
+
+    # Crawler state kalıcılığını doğrula
+    state_file = tmp_path / "data/state/vergi_crawler_state.json"
+    st = load_crawler_state(state_file)
+    st["stream_index"] = 4
+    st["pages"]["D3::vergi"] = 7
+    save_crawler_state(state_file, st)
+    reloaded = load_crawler_state(state_file)
+    assert reloaded["stream_index"] == 4
+    assert reloaded["pages"]["D3::vergi"] == 7
+
+
+

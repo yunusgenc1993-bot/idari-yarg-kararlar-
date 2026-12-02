@@ -26,6 +26,7 @@ from .enrichment import enrich_decision
 from .evaluator import evaluate_legal_issue
 from .exporter import export_all_datasets
 from .storage import DecisionRepository
+from .timed_crawler import run_timed_tax_crawl
 
 app = typer.Typer(
     name="idari-yargi",
@@ -163,6 +164,44 @@ def collect_cmd(
             f"[bold cyan]Veri setleri güncellendi:[/bold cyan] "
             f"{summary['karar_sayisi']} karar, {summary['chunk_sayisi']} RAG parçası, "
             f"{summary['emsal_sayisi']} emsal karar."
+        )
+
+
+@app.command("collect-vergi-sureli")
+def collect_vergi_sureli_cmd(
+    dakika: float = typer.Option(
+        30.0, "--dakika", "-m", min=0.5, max=180.0, help="Toplama süresi (dakika, varsayılan 30)"
+    ),
+    delay: float = typer.Option(3.8, "--delay", help="İstekler arası bekleme süresi (saniye)"),
+    data_dir: Path = typer.Option(Path("data"), "--data-dir", help="Veri klasörü"),
+    no_export: bool = typer.Option(False, "--no-export", help="Bitişte otomatik export yapma"),
+) -> None:
+    """Belirtilen süre boyunca (örn. 30 dk) kaldığı yerden devam ederek Danıştay vergi kararları toplar."""
+    console.print(
+        f"[bold blue]Süreli Danıştay vergi taraması başlıyor:[/bold blue] "
+        f"süre={dakika} dk, aralık={delay} sn"
+    )
+    res = asyncio.run(
+        run_timed_tax_crawl(
+            data_dir=data_dir,
+            duration_minutes=dakika,
+            delay_s=delay,
+        )
+    )
+    console.print(
+        f"[bold green]Tamamlandı ({res['durum']}):[/bold green] "
+        f"{res['eklenen_karar']} yeni vergi kararı ({res['gecen_saniye']} sn), "
+        f"daire dağılımı={res['daire_dagilimi']}"
+    )
+    if res["uyarilar"]:
+        for w in res["uyarilar"][:5]:
+            console.print(f"  [yellow]Uyarı:[/yellow] {w}")
+
+    if not no_export:
+        summary = export_all_datasets(DecisionRepository(data_dir))
+        console.print(
+            f"[bold cyan]Veri setleri güncellendi:[/bold cyan] "
+            f"{summary['karar_sayisi']} karar, {summary['chunk_sayisi']} RAG parçası."
         )
 
 

@@ -1,0 +1,52 @@
+{
+  "karar_id": "danistay-yayin-danistay-vddk-bulten-32-e2022-933-k2024-102",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "vddk-bulten-32-e2022-933-k2024-102",
+  "kaynak_url": "https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/2025-05-30-11-20-8624338.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2022/933",
+  "karar_no": "2024/102",
+  "karar_tarihi": "2024-03-06",
+  "karar_tarihi_tr": "06.03.2024",
+  "yil": 2024,
+  "karar_turu": "İptal / Tam Yargı",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "vergi-hukuku"
+  ],
+  "anahtar_kelimeler": [
+    "vergi",
+    "faiz",
+    "düzeltme",
+    "daireleri",
+    "örtülü",
+    "sermaye",
+    "zarar",
+    "iştirak",
+    "kazancı",
+    "istisnası"
+  ],
+  "mevzuat_atiflari": [],
+  "ozet": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 6/3/2024 ve 27/3/2024 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2022/933\nKarar No: 2024/102\nKarar Tarihi: 6/3/2024 6- VDDK, E:2022/933, K:2024/102, 6/3/2024\n(Kurumlar Vergisi Kanunu, örtülü sermaye, faiz, kur farkı, düzeltme, zarar,\niştirak kazancı istisnası)\nÖzet: İlişkili şirkete verilen borcun örtülü sermaye olarak kabul edilmesi\nnedeniyle borç üzerinden hesaplanan faiz ve kur farkının, borcu alan şirketler\ntarafından kanunen kabul edilmeyen gider olarak dikkate alınmasına rağmen zarar\nedilmesi yahut düzeltme tut",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 82,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)"
+    ]
+  },
+  "metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 6/3/2024 ve 27/3/2024 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2022/933\nKarar No: 2024/102\nKarar Tarihi: 6/3/2024\n\n6- VDDK, E:2022/933, K:2024/102, 6/3/2024\n(Kurumlar Vergisi Kanunu, örtülü sermaye, faiz, kur farkı, düzeltme, zarar,\niştirak kazancı istisnası)\nÖzet: İlişkili şirkete verilen borcun örtülü sermaye olarak kabul edilmesi\nnedeniyle borç üzerinden hesaplanan faiz ve kur farkının, borcu alan şirketler\ntarafından kanunen kabul edilmeyen gider olarak dikkate alınmasına rağmen zarar\nedilmesi yahut düzeltme tutarına isabet eden vergi tutarından daha düşük tutarlı\n\n3\nvergi ödenmesi halinde de borç veren kurum nezdinde gerekli düzeltme işlemleri\nyapılabileceği; dolayısıyla anılan borca ilişkin faiz gelirinin elde edilen kâr payı\nsayılarak iştirak kazancı istisnası kapsamında değerlendirilmesinin gerektiği",
+  "bolumler": {
+    "tam_metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 6/3/2024 ve 27/3/2024 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2022/933\nKarar No: 2024/102\nKarar Tarihi: 6/3/2024\n\n6- VDDK, E:2022/933, K:2024/102, 6/3/2024\n(Kurumlar Vergisi Kanunu, örtülü sermaye, faiz, kur farkı, düzeltme, zarar,\niştirak kazancı istisnası)\nÖzet: İlişkili şirkete verilen borcun örtülü sermaye olarak kabul edilmesi\nnedeniyle borç üzerinden hesaplanan faiz ve kur farkının, borcu alan şirketler\ntarafından kanunen kabul edilmeyen gider olarak dikkate alınmasına rağmen zarar\nedilmesi yahut düzeltme tutarına isabet eden vergi tutarından daha düşük tutarlı\n\n3\nvergi ödenmesi halinde de borç veren kurum nezdinde gerekli düzeltme işlemleri\nyapılabileceği; dolayısıyla anılan borca ilişkin faiz gelirinin elde edilen kâr payı\nsayılarak iştirak kazancı istisnası kapsamında değerlendirilmesinin gerektiği"
+  },
+  "karakter_sayisi": 919,
+  "kelime_sayisi": 120,
+  "toplanma_tarihi": "2026-12-02T07:52:57.446773+00:00",
+  "arama_sorgusu": "6/3/2024 ve 27/3/2024 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni"
+}

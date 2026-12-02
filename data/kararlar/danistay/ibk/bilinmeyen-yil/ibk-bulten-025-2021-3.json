@@ -1,0 +1,41 @@
+{
+  "karar_id": "danistay-yayin-danistay-ibk-bulten-025-2021-3",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "ibk-bulten-025-2021-3",
+  "kaynak_url": "https://danistay.gov.tr/assets/pdf/upload/2021-3.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "İçtihatları Birleştirme Kurulu",
+  "daire_kodu": "IBK",
+  "daire_slug": "ibk",
+  "esas_no": "",
+  "karar_no": "",
+  "karar_tarihi": null,
+  "karar_tarihi_tr": null,
+  "yil": null,
+  "karar_turu": "İçtihatların Birleştirilmesi",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "ictihat-birlestirme"
+  ],
+  "anahtar_kelimeler": [],
+  "mevzuat_atiflari": [],
+  "ozet": "tarihten itibaren faize hükmedilmesi gerektiği hakkında.",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "baglayici",
+    "emsal_skoru": 98,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay İçtihatları Birleştirme Kurulu kararı (bağlayıcı içtihat)"
+    ]
+  },
+  "metin": "\u0004\f\u0006\n\u0007\f\b\u0003\u0005\n\u0016\u0013\u0015\u0014\n\u000e\u0015\u0016\u0012\u0016\u0013\u0015\b\u0014 \u0011\u0014\u0007\u0006\u0014 \u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0004\f\u0007\u0006\n\u0003\u0005 \f\b\f\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\n\u000f\u0010\u0015\u0005\u0015\u0003\u0016\u0004\u0012\u0016",
+  "bolumler": {
+    "tam_metin": "\u0004\f\u0006\n\u0007\f\b\u0003\u0005\n\u0016\u0013\u0015\u0014\n\u000e\u0015\u0016\u0012\u0016\u0013\u0015\b\u0014 \u0011\u0014\u0007\u0006\u0014 \u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0004\f\u0007\u0006\n\u0003\u0005 \f\b\f\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\n\u000f\u0010\u0015\u0005\u0015\u0003\u0016\u0004\u0012\u0016"
+  },
+  "karakter_sayisi": 112,
+  "kelime_sayisi": 13,
+  "toplanma_tarihi": "2026-12-02T07:59:35.965646+00:00",
+  "arama_sorgusu": "Danıştay İBK Karar Bülteni (1965-2024)"
+}

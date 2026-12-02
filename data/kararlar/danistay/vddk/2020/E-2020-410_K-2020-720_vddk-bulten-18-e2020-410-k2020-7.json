@@ -1,0 +1,53 @@
+{
+  "karar_id": "danistay-yayin-danistay-vddk-bulten-18-e2020-410-k2020-720",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "vddk-bulten-18-e2020-410-k2020-720",
+  "kaynak_url": "https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/2025-08-08-10-05-9494038.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2020/410",
+  "karar_no": "2020/720",
+  "karar_tarihi": "2020-06-12",
+  "karar_tarihi_tr": "12.06.2020",
+  "yil": 2020,
+  "karar_turu": "İptal / Tam Yargı",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "vergi-hukuku"
+  ],
+  "anahtar_kelimeler": [
+    "zamanaşımı",
+    "vergi ziyaı",
+    "katma",
+    "değer",
+    "takdir",
+    "komisyonuna",
+    "tarh",
+    "zamanaşımının",
+    "daireleri",
+    "durması"
+  ],
+  "mevzuat_atiflari": [],
+  "ozet": "Konu: i. Kanun'da takdir komisyonuna başvurulmasına bağlanan ve belirlilik ile\nöngörülebilirlik arz eden hukuki sonuç zamanaşımının durması olduğundan takdir\nkomisyonuna sevkle tarh zamanaşımının durduğunun kabulünün gerektiği\nii. Önceki döneme ait vergi ziyaı cezal",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 82,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)"
+    ]
+  },
+  "metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 12/6/2020 ve 1/7/2020 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemlerine Ait Kararlar Bülteni\nEsas No: 2020/410\nKarar No: 2020/720\nKarar Tarihi: 12/6/2020\n\n8- VDDK, E:2020/410, K:2020/720, 12/6/2020\n(Vergi Usul Kanunu, takdir komisyonuna sevk, tarh zamanaşımının\ndurması, devreden katma değer vergisi)\nÖzet:\ni. Kanun'da takdir komisyonuna başvurulmasına bağlanan ve belirlilik ile\nöngörülebilirlik arz eden hukuki sonuç zamanaşımının durması olduğundan takdir\nkomisyonuna sevkle tarh zamanaşımının durduğunun kabulünün gerektiği\nii. Önceki döneme ait vergi ziyaı cezalı katma değer vergilerinin zamanaşımına\nuğradığından bahsedilemeyeceğinden, sonraki döneme devreden katma değer\nvergisinin azaltılması sonucu yeniden düzenlenen beyan tablosuna göre re'sen tarh\nedilen vergi ziyaı cezalı katma değer vergilerinin dayanaksız kaldığından söz\nedilemeyeceği",
+  "bolumler": {
+    "baslik": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 12/6/2020 ve 1/7/2020 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemlerine Ait Kararlar Bülteni\nEsas No: 2020/410\nKarar No: 2020/720\nKarar Tarihi: 12/6/2020\n\n8- VDDK, E:2020/410, K:2020/720, 12/6/2020\n(Vergi Usul Kanunu, takdir komisyonuna sevk, tarh zamanaşımının\ndurması, devreden katma değer vergisi)",
+    "istemin_konusu": "i. Kanun'da takdir komisyonuna başvurulmasına bağlanan ve belirlilik ile\nöngörülebilirlik arz eden hukuki sonuç zamanaşımının durması olduğundan takdir\nkomisyonuna sevkle tarh zamanaşımının durduğunun kabulünün gerektiği\nii. Önceki döneme ait vergi ziyaı cezalı katma değer vergilerinin zamanaşımına\nuğradığından bahsedilemeyeceğinden, sonraki döneme devreden katma değer\nvergisinin azaltılması sonucu yeniden düzenlenen beyan tablosuna göre re'sen tarh\nedilen vergi ziyaı cezalı katma değer vergilerinin dayanaksız kaldığından söz\nedilemeyeceği"
+  },
+  "karakter_sayisi": 916,
+  "kelime_sayisi": 113,
+  "toplanma_tarihi": "2026-12-02T07:53:01.248156+00:00",
+  "arama_sorgusu": "12/6/2020 ve 1/7/2020 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemlerine Ait Kararlar Bülteni "
+}

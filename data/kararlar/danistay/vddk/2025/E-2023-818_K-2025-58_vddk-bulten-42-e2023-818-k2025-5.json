@@ -1,0 +1,55 @@
+{
+  "karar_id": "danistay-yayin-danistay-vddk-bulten-42-e2023-818-k2025-58",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "vddk-bulten-42-e2023-818-k2025-58",
+  "kaynak_url": "https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/2025-06-23-01-20-7073140.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2023/818",
+  "karar_no": "2025/58",
+  "karar_tarihi": "2025-02-05",
+  "karar_tarihi_tr": "05.02.2025",
+  "yil": 2025,
+  "karar_turu": "İptal / Tam Yargı",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "vergi-hukuku"
+  ],
+  "anahtar_kelimeler": [
+    "katma",
+    "değer",
+    "vergi",
+    "vergisi",
+    "kanunu",
+    "daireleri",
+    "vddk",
+    "içtihat",
+    "imha",
+    "emtia"
+  ],
+  "mevzuat_atiflari": [
+    "3065 sayılı Katma Değer Vergisi Kanunu"
+  ],
+  "ozet": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 5/02/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2023/818\nKarar No: 2025/58\nKarar Tarihi: 05/02/2025 15- VDDK, E:2023/818, K:2025/58, 05/02/2025\nİçtihat değişikliği/Önceki içtihat: VDDK, E:2021/502, K:2023/117, 15/02/2023\n(Katma Değer Vergisi Kanunu, Vergi Usul Kanunu, emsal bedel takdiri ile\nbirlikte imha edilen emtia, zayi mal, kıymeti düşen mal, indirilemeyecek katma\ndeğer vergisi)\nÖzet: Cam kırığı haline getirilmek suretiyle imha edilen cam niteliğindeki\nemtianın belirli bir ekonomik değere sahip olduğu görül",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 88,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)",
+      "Emsal karar değerlendirmesi içeriyor"
+    ]
+  },
+  "metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 5/02/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2023/818\nKarar No: 2025/58\nKarar Tarihi: 05/02/2025\n\n15- VDDK, E:2023/818, K:2025/58, 05/02/2025\nİçtihat değişikliği/Önceki içtihat: VDDK, E:2021/502, K:2023/117, 15/02/2023\n(Katma Değer Vergisi Kanunu, Vergi Usul Kanunu, emsal bedel takdiri ile\nbirlikte imha edilen emtia, zayi mal, kıymeti düşen mal, indirilemeyecek katma\ndeğer vergisi)\nÖzet: Cam kırığı haline getirilmek suretiyle imha edilen cam niteliğindeki\nemtianın belirli bir ekonomik değere sahip olduğu görüldüğünden 3065 sayılı Katma\nDeğer Vergisi Kanunu’nun 30. maddesinin birinci fıkrasının (c) işaretli bendi uyarınca\nzayi mal olarak kabul edilemeyeceği ve bu emtia nedeniyle yüklenilen katma değer\nvergisinin indirim konusu edilebileceği",
+  "bolumler": {
+    "tam_metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 5/02/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2023/818\nKarar No: 2025/58\nKarar Tarihi: 05/02/2025\n\n15- VDDK, E:2023/818, K:2025/58, 05/02/2025\nİçtihat değişikliği/Önceki içtihat: VDDK, E:2021/502, K:2023/117, 15/02/2023\n(Katma Değer Vergisi Kanunu, Vergi Usul Kanunu, emsal bedel takdiri ile\nbirlikte imha edilen emtia, zayi mal, kıymeti düşen mal, indirilemeyecek katma\ndeğer vergisi)\nÖzet: Cam kırığı haline getirilmek suretiyle imha edilen cam niteliğindeki\nemtianın belirli bir ekonomik değere sahip olduğu görüldüğünden 3065 sayılı Katma\nDeğer Vergisi Kanunu’nun 30. maddesinin birinci fıkrasının (c) işaretli bendi uyarınca\nzayi mal olarak kabul edilemeyeceği ve bu emtia nedeniyle yüklenilen katma değer\nvergisinin indirim konusu edilebileceği"
+  },
+  "karakter_sayisi": 855,
+  "kelime_sayisi": 112,
+  "toplanma_tarihi": "2026-12-02T07:52:53.466652+00:00",
+  "arama_sorgusu": "5/02/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni"
+}

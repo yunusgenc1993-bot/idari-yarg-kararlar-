@@ -7,7 +7,7 @@ from typing import Dict, List, Literal, Optional
 
 from pydantic import BaseModel, Field
 
-SourceType = Literal["bedesten", "danistay", "uyusmazlik", "yerel"]
+SourceType = Literal["bedesten", "danistay", "danistay-yayin", "uyusmazlik", "yerel"]
 PrecedentLevel = Literal["baglayici", "yuksek", "orta", "standart"]
 
 
@@ -77,6 +77,8 @@ class RawDecisionPayload(BaseModel):
     metin: str
     arama_sorgusu: Optional[str] = None
     topic_hint: Optional[str] = None
+    resmi_ozet: Optional[str] = None
+    resmi_anahtar_kelimeler: List[str] = Field(default_factory=list)
 
 
 class RagChunk(BaseModel):

@@ -1,0 +1,55 @@
+{
+  "karar_id": "danistay-yayin-danistay-vddk-bulten-60-e2025-248-k2026-217",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "vddk-bulten-60-e2025-248-k2026-217",
+  "kaynak_url": "https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/2026-10-30-05-44-5845060.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2025/248",
+  "karar_no": "2026/217",
+  "karar_tarihi": "2026-03-11",
+  "karar_tarihi_tr": "11.03.2026",
+  "yil": 2026,
+  "karar_turu": "İptal / Tam Yargı",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "vergi-hukuku"
+  ],
+  "anahtar_kelimeler": [
+    "vergi",
+    "daireleri",
+    "katma",
+    "değer",
+    "vergisi",
+    "ortaklık",
+    "ihbarname",
+    "ayrı",
+    "mükellefi",
+    "3065 sayılı Katma Değer Vergisi Kanunu"
+  ],
+  "mevzuat_atiflari": [
+    "3065 sayılı Katma Değer Vergisi Kanunu"
+  ],
+  "ozet": "Konu: i. Katma değer vergisi uygulamasında adi ortaklıkların, bağımsız işletme\nbirimleri olarak ayrı vergi mükellefiyetine sahip olduğu, buna göre, adi ortaklıklar\ntarafından defter tutma, belge düzenleme, muhafaza ve ibraz ödevleri ile beyanname\nverme ve vergi ödem",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 82,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)"
+    ]
+  },
+  "metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 11/03/2026 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2025/248\nKarar No: 2026/217\nKarar Tarihi: 11/03/2026\n\n2- VDDK, E:2025/248, K:2026/217, 11/03/2026\n(3065 sayılı Katma Değer Vergisi Kanunu, adi ortaklık adına ihbarname\ndüzenlenmesi)\nÖzet:\ni. Katma değer vergisi uygulamasında adi ortaklıkların, bağımsız işletme\nbirimleri olarak ayrı vergi mükellefiyetine sahip olduğu, buna göre, adi ortaklıklar\ntarafından defter tutma, belge düzenleme, muhafaza ve ibraz ödevleri ile beyanname\nverme ve vergi ödeme gibi ödevlerin ortaklardan ayrı olarak yerine getirilmesi\ngerektiği\nii. Bu durumda, vergi mükellefi olan adi ortaklık adına mükellefi olduğu\nvergilerin takibi amacıyla ihbarname düzenlenebileceği",
+  "bolumler": {
+    "baslik": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 11/03/2026 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2025/248\nKarar No: 2026/217\nKarar Tarihi: 11/03/2026\n\n2- VDDK, E:2025/248, K:2026/217, 11/03/2026\n(3065 sayılı Katma Değer Vergisi Kanunu, adi ortaklık adına ihbarname\ndüzenlenmesi)",
+    "istemin_konusu": "i. Katma değer vergisi uygulamasında adi ortaklıkların, bağımsız işletme\nbirimleri olarak ayrı vergi mükellefiyetine sahip olduğu, buna göre, adi ortaklıklar\ntarafından defter tutma, belge düzenleme, muhafaza ve ibraz ödevleri ile beyanname\nverme ve vergi ödeme gibi ödevlerin ortaklardan ayrı olarak yerine getirilmesi\ngerektiği\nii. Bu durumda, vergi mükellefi olan adi ortaklık adına mükellefi olduğu\nvergilerin takibi amacıyla ihbarname düzenlenebileceği"
+  },
+  "karakter_sayisi": 797,
+  "kelime_sayisi": 104,
+  "toplanma_tarihi": "2026-12-02T07:52:50.004036+00:00",
+  "arama_sorgusu": "11/03/2026 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni"
+}

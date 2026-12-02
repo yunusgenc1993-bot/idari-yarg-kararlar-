@@ -130,7 +130,11 @@ def normalize_court_and_chamber(
 
     if "ictihatlari birlestirme" in chamber_low or "ibk" == chamber_low:
         return mahkeme, mahkeme_slug, "İçtihatları Birleştirme Kurulu", "IBK", "ibk"
-    if "idare dava daireleri" in chamber_low or "iddk" == chamber_low:
+    if (
+        "idare dava daireleri" in chamber_low
+        or "idari dava daireleri" in chamber_low
+        or "iddk" == chamber_low
+    ):
         return mahkeme, mahkeme_slug, "İdare Dava Daireleri Kurulu", "IDDK", "iddk"
     if "vergi dava daireleri" in chamber_low or "vddk" == chamber_low:
         return mahkeme, mahkeme_slug, "Vergi Dava Daireleri Kurulu", "VDDK", "vddk"
@@ -146,6 +150,19 @@ def normalize_court_and_chamber(
     if m and mahkeme_slug == "danistay":
         num = int(m.group(1))
         return mahkeme, mahkeme_slug, f"{num}. Daire", f"D{num}", f"{num}-daire"
+
+    # Yazıyla daire adları ("Üçüncü Daire", "Dokuzuncu Daire", "Onüçüncü Daire" vb.)
+    spelled_map = {
+        "birinci": 1, "ikinci": 2, "ucuncu": 3, "dorduncu": 4, "besinci": 5,
+        "altinci": 6, "yedinci": 7, "sekizinci": 8, "dokuzuncu": 9, "onuncu": 10,
+        "onbirinci": 11, "on birinci": 11, "onikinci": 12, "on ikinci": 12,
+        "onucuncu": 13, "on ucuncu": 13, "ondorduncu": 14, "on dorduncu": 14,
+        "onbesinci": 15, "on besinci": 15, "onaltinci": 16, "onyedinci": 17,
+    }
+    if mahkeme_slug == "danistay" and "daire" in chamber_low:
+        for word, num in sorted(spelled_map.items(), key=lambda kv: -len(kv[0])):
+            if re.search(rf"\b{re.escape(word)}\s+daire", chamber_low):
+                return mahkeme, mahkeme_slug, f"{num}. Daire", f"D{num}", f"{num}-daire"
 
     m_code = re.fullmatch(r"d(\d{1,2})", chamber_low)
     if m_code and mahkeme_slug == "danistay":

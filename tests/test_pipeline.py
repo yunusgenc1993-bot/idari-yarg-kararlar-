@@ -7,6 +7,11 @@ import json
 from pathlib import Path
 
 from idari_yargi.chambers import normalize_court_and_chamber, resolve_chamber_api_name, slugify_tr
+from idari_yargi.collectors.danistay_yayinlari import (
+    TAX_AND_IBK_CHAMBERS,
+    parse_kararlar_dergisi_decisions,
+    parse_vddk_bulletin_decisions,
+)
 from idari_yargi.collectors.local_importer import import_local_decisions
 from idari_yargi.enrichment import enrich_decision
 from idari_yargi.exporter import export_all_datasets
@@ -148,3 +153,61 @@ def test_local_importer_reads_txt(tmp_path: Path) -> None:
     assert len(items) == 1
     assert items[0].kaynak == "yerel"
     assert items[0].mahkeme == "İdare Mahkemesi"
+
+
+def test_danistay_yayinlari_parsers_and_spelled_chambers() -> None:
+    assert normalize_court_and_chamber("Danıştay", "ÜÇÜNCÜ DAİRE")[3] == "D3"
+    assert normalize_court_and_chamber("Danıştay", "DOKUZUNCU DAİRE")[3] == "D9"
+
+    bulletin_sample = """
+    1- VDDK, E:2026/317, K:2026/438, 29/06/2026
+    (2577 sayılı İdari Yargılama Usulü Kanunu, 4760 sayılı ÖTV Kanunu)
+    Özet:
+    i. Yanlış maddi olayın incelenmesi suretiyle verilen kararda hukuka uygunluk bulunmadığı.
+
+    2- VDDK, E:2026/224, K:2026/557, 29/06/2026
+    (Vergi ziyaı cezası, faiz istemi)
+    Özet:
+    i. Davacının faiz istemi hakkında hüküm kurulmamasının usule aykırı olduğu.
+    """
+    b_items = parse_vddk_bulletin_decisions(
+        bulletin_sample,
+        bulletin_title="29/06/2026 VDDK Bülteni",
+        bulletin_id="65",
+        source_url="https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/test.pdf",
+    )
+    assert len(b_items) == 2
+    assert b_items[0].esas_no == "2026/317"
+    assert b_items[0].karar_no == "2026/438"
+    assert len(b_items[0].resmi_anahtar_kelimeler) == 2
+
+    journal_sample = """
+    T.C.
+    D A N I Ş T A Y
+    ÜÇÜNCÜ DAİRE
+    Esas No : 2024/101
+    Karar No : 2025/202
+
+    Anahtar Kelimeler : -Katma Değer Vergisi, -Sahte Fatura, -Vergi Ziyaı
+
+    Özeti : Katma değer vergisi indirimlerinin reddi suretiyle yapılan cezalı tarhiyata ilişkin karar özeti.
+
+    İSTEMİN KONUSU : Davacı şirket adına düzenlenen vergi inceleme raporu uyarınca salınan üç kat vergi ziyaı
+    cezalı katma değer vergisinin iptali istemiyle açılan davada 213 sayılı Vergi Usul Kanunu uyarınca
+    verilen kararın 15/03/2025 tarihinde oybirliği ile bozulmasına karar verildi.
+    """
+    j_items = parse_kararlar_dergisi_decisions(
+        journal_sample,
+        issue_label="T.C. Danıştay Kararlar Dergisi Sayı 19",
+        issue_id="19",
+        source_url="https://www.danistay.gov.tr/assets/pdf/yayinlar/dergi/test.pdf",
+        allowed_chambers=TAX_AND_IBK_CHAMBERS,
+    )
+    assert len(j_items) == 1
+    assert j_items[0].esas_no == "2024/101"
+    assert j_items[0].karar_tarihi_raw == "15/03/2025"
+    assert "Katma Değer Vergisi" in j_items[0].resmi_anahtar_kelimeler
+    rec = enrich_decision(j_items[0])
+    assert rec.daire_kodu == "D3"
+    assert "vergi-hukuku" in rec.konular
+

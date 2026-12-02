@@ -1,0 +1,41 @@
+{
+  "karar_id": "danistay-yayin-danistay-ibk-bulten-096-2021-12-30-12-13-7971815",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "ibk-bulten-096-2021-12-30-12-13-7971815",
+  "kaynak_url": "https://danistay.gov.tr/assets/pdf/upload/2021-12-30-12-13-7971815.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "İçtihatları Birleştirme Kurulu",
+  "daire_kodu": "IBK",
+  "daire_slug": "ibk",
+  "esas_no": "",
+  "karar_no": "",
+  "karar_tarihi": null,
+  "karar_tarihi_tr": null,
+  "yil": null,
+  "karar_turu": "İçtihatların Birleştirilmesi",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "ictihat-birlestirme"
+  ],
+  "anahtar_kelimeler": [],
+  "mevzuat_atiflari": [],
+  "ozet": "temsilcilerin takibinin gerekmediği hakkında.",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "baglayici",
+    "emsal_skoru": 98,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay İçtihatları Birleştirme Kurulu kararı (bağlayıcı içtihat)"
+    ]
+  },
+  "metin": "DANIŞTAY KARARI\n20 Haziran 2019 PERŞEMBE Resmî Gazete Sayı : 30807",
+  "bolumler": {
+    "tam_metin": "DANIŞTAY KARARI\n20 Haziran 2019 PERŞEMBE Resmî Gazete Sayı : 30807"
+  },
+  "karakter_sayisi": 66,
+  "kelime_sayisi": 11,
+  "toplanma_tarihi": "2026-12-02T08:00:34.180828+00:00",
+  "arama_sorgusu": "Danıştay İBK Karar Bülteni (1965-2024)"
+}

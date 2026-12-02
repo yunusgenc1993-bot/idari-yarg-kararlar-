@@ -1,0 +1,55 @@
+{
+  "karar_id": "danistay-yayin-danistay-vddk-bulten-42-e2024-52-k2025-19",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "vddk-bulten-42-e2024-52-k2025-19",
+  "kaynak_url": "https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/2025-06-23-01-20-7073140.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2024/52",
+  "karar_no": "2025/19",
+  "karar_tarihi": "2025-02-05",
+  "karar_tarihi_tr": "05.02.2025",
+  "yil": 2025,
+  "karar_turu": "İptal / Tam Yargı",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "vergi-hukuku"
+  ],
+  "anahtar_kelimeler": [
+    "zamanaşımı",
+    "ödeme emri",
+    "şirket",
+    "hisse",
+    "sorumluluğu",
+    "vergi",
+    "doğuran",
+    "davacının",
+    "kamu",
+    "yeni"
+  ],
+  "mevzuat_atiflari": [
+    "6102 sayılı Türk Ticaret Kanunu"
+  ],
+  "ozet": "Konu: i. İlgili vergi beyannamelerinin verilmesi üzerine tarh ve tahakkuk eden damga\nvergisini ve geçici verginin vadesinde ödenmemesi üzerine hesaplanan gecikme\nzammını doğuran olayın gerçekleştiği tarihte asıl amme borçlusu şirkette ortaklık\nsıfatı bulunmayan dava",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 82,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)"
+    ]
+  },
+  "metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 5/02/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2024/52\nKarar No: 2025/19\nKarar Tarihi: 05/02/2025\n\n4- VDDK, E:2024/52, K:2025/19, 05/02/2025\nİçtihat değişikliği/Önceki içtihat: VDDK, E:2021/714, K:2022/1019, 14/09/2022\n(6183 sayılı Kanun, 6102 sayılı Türk Ticaret Kanunu, 6736 sayılı Kanun,\nlimited şirket ortağı, ödeme emri, yapılandırma başvurusu, yeni bir hukuki durum,\nhisse devri, ortağın sorumluluğu, kıst dönem sorumluluğu, vergiyi doğuran olay)\nÖzet:\ni. İlgili vergi beyannamelerinin verilmesi üzerine tarh ve tahakkuk eden damga\nvergisini ve geçici verginin vadesinde ödenmemesi üzerine hesaplanan gecikme\nzammını doğuran olayın gerçekleştiği tarihte asıl amme borçlusu şirkette ortaklık\nsıfatı bulunmayan davacının anılan kamu alacaklarından sorumluluğunun\nbulunmadığı\nii. 6102 sayılı Kanun’un 595. maddesinde, limited şirket ortaklarının esas\nsermaye paylarının devrinin geçerliliği için tescil ve ilan edilme şartı aranmadığından\nhisse devriyle ortaklıktan ayrılmanın tescil ve ilanının, kurucu bir etkiye sahip\nolmayıp açıklayıcı mahiyette olduğu\niii. Ortakların sorumluluklarının sona erdiği tarihin tespitinde, kural olarak,\nortaklar genel kurulu kararının tarihinin değil hisse devir sözleşmesinin tarihinin esas\nalınmasının gerektiği\niv. Kamu icra hukukunda dönemsellik ilkesi geçerli olduğundan, belirli bir\ndönem ortaklık sıfatı bulunan bir kişinin kamu alacağından sorumluluğunun, şirket\nadına tarh ve tahakkuk ettirilen vergilerin tahakkuk ettiği tarih ve bu vergilerin vade\ntarihlerine göre değil kamu alacağının (vergi alacağının) doğduğu tarihin esas alınarak\nbelirlenmesinin gerektiği\nv. 06/05/2016 tarihli hisse devir sözleşmesi ile şirketten ayrılan davacının, bu\ntarihten sonra meydana gelen vergiyi doğuran olay nedeniyle ortaya çıkan şirket\nborçlarından şirket ortağı sıfatıyla sorumluluğu bulunmadığından, kurumlar vergisi,\nkatma değer vergisi, gelir (stopaj) vergisi bakımından vergiyi doğuran olayın\ngerçekleştiği tarih ile davacının hisse devir sözleşmesi ile şirketten ayrıldığı tarih\ndikkate alınmak suretiyle kıst dönem sorumluluğu da dahil olmak üzere davacı adına\ndüzenlenen ödeme emirlerinin bu yönden yeniden değerlendirilmesinin ve bu\ndeğerlendirmenin sonucuna göre karar verilmesinin gerektiği\nvi. Davacının şirket ortaklığından ayrıldığı tarihten sonra şirket tarafından\nyapılandırmaya başvurulmuş olması ve buna bağlı olarak amme alacağının yeni\n\n6\nödeme planına bağlanmış olması, ortağın sorumluluğu bakımından, tek başına borcun\nniteliğini değiştiren veya borcu sona erdiren yeni bir hukuki durum olmadığı, bu\ndurumun zamanaşımına olan etkisi dışında asıl borçluya ait amme borcunun\nödenmemesi halinde ortağın sorumluluğunu düzenleyen kurallar gereğince borcun\ntakibinde gelinen aşamayı değiştirmeyeceği",
+  "bolumler": {
+    "baslik": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 5/02/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2024/52\nKarar No: 2025/19\nKarar Tarihi: 05/02/2025\n\n4- VDDK, E:2024/52, K:2025/19, 05/02/2025\nİçtihat değişikliği/Önceki içtihat: VDDK, E:2021/714, K:2022/1019, 14/09/2022\n(6183 sayılı Kanun, 6102 sayılı Türk Ticaret Kanunu, 6736 sayılı Kanun,\nlimited şirket ortağı, ödeme emri, yapılandırma başvurusu, yeni bir hukuki durum,\nhisse devri, ortağın sorumluluğu, kıst dönem sorumluluğu, vergiyi doğuran olay)",
+    "istemin_konusu": "i. İlgili vergi beyannamelerinin verilmesi üzerine tarh ve tahakkuk eden damga\nvergisini ve geçici verginin vadesinde ödenmemesi üzerine hesaplanan gecikme\nzammını doğuran olayın gerçekleştiği tarihte asıl amme borçlusu şirkette ortaklık\nsıfatı bulunmayan davacının anılan kamu alacaklarından sorumluluğunun\nbulunmadığı\nii. 6102 sayılı Kanun’un 595. maddesinde, limited şirket ortaklarının esas\nsermaye paylarının devrinin geçerliliği için tescil ve ilan edilme şartı aranmadığından\nhisse devriyle ortaklıktan ayrılmanın tescil ve ilanının, kurucu bir etkiye sahip\nolmayıp açıklayıcı mahiyette olduğu\niii. Ortakların sorumluluklarının sona erdiği tarihin tespitinde, kural olarak,\nortaklar genel kurulu kararının tarihinin değil hisse devir sözleşmesinin tarihinin esas\nalınmasının gerektiği\niv. Kamu icra hukukunda dönemsellik ilkesi geçerli olduğundan, belirli bir\ndönem ortaklık sıfatı bulunan bir kişinin kamu alacağından sorumluluğunun, şirket\nadına tarh ve tahakkuk ettirilen vergilerin tahakkuk ettiği tarih ve bu vergilerin vade\ntarihlerine göre değil kamu alacağının (vergi alacağının) doğduğu tarihin esas alınarak\nbelirlenmesinin gerektiği\nv. 06/05/2016 tarihli hisse devir sözleşmesi ile şirketten ayrılan davacının, bu\ntarihten sonra meydana gelen vergiyi doğuran olay nedeniyle ortaya çıkan şirket\nborçlarından şirket ortağı sıfatıyla sorumluluğu bulunmadığından, kurumlar vergisi,\nkatma değer vergisi, gelir (stopaj) vergisi bakımından vergiyi doğuran olayın\ngerçekleştiği tarih ile davacının hisse devir sözleşmesi ile şirketten ayrıldığı tarih\ndikkate alınmak suretiyle kıst dönem sorumluluğu da dahil olmak üzere davacı adına\ndüzenlenen ödeme emirlerinin bu yönden yeniden değerlendirilmesinin ve bu\ndeğerlendirmenin sonucuna göre karar verilmesinin gerektiği\nvi. Davacının şirket ortaklığından ayrıldığı tarihten sonra şirket tarafından\nyapılandırmaya başvurulmuş olması ve buna bağlı olarak amme alacağının yeni\n\n6\nödeme planına bağlanmış olması, ortağın sorumluluğu bakımından, tek başına borcun\nniteliğini değiştiren veya borcu sona erdiren yeni bir hukuki durum olmadığı, bu\ndurumun zamanaşımına olan etkisi dışında asıl borçluya ait amme borcunun\nödenmemesi halinde ortağın sorumluluğunu düzenleyen kurallar gereğince borcun\ntakibinde gelinen aşamayı değiştirmeyeceği"
+  },
+  "karakter_sayisi": 2854,
+  "kelime_sayisi": 357,
+  "toplanma_tarihi": "2026-12-02T07:52:53.402825+00:00",
+  "arama_sorgusu": "5/02/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni"
+}

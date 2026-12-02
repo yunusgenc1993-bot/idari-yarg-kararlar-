@@ -1,0 +1,55 @@
+{
+  "karar_id": "danistay-yayin-danistay-vddk-bulten-51-e2023-1367-k2025-753",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "vddk-bulten-51-e2023-1367-k2025-753",
+  "kaynak_url": "https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/2026-02-11-03-25-0550223.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2023/1367",
+  "karar_no": "2025/753",
+  "karar_tarihi": "2025-10-08",
+  "karar_tarihi_tr": "08.10.2025",
+  "yil": 2025,
+  "karar_turu": "İptal / Tam Yargı",
+  "sonuc": "Red",
+  "konular": [
+    "vergi-hukuku"
+  ],
+  "anahtar_kelimeler": [
+    "katma",
+    "değer",
+    "teslim",
+    "ortaklık",
+    "vergi",
+    "daireleri",
+    "iade",
+    "ortaklara",
+    "bağımsız",
+    "bölümlerin"
+  ],
+  "mevzuat_atiflari": [
+    "3065 sayılı Katma Değer Vergisi Kanunu"
+  ],
+  "ozet": "Konu: i. 3065 sayılı Kanun’un 2. maddesinde teslim tarif edilirken nihai tüketimden\nbahsedilmediği dikkate alındığında teslim için aranan tek koşulun tasarruf hakkının\ndevredilmesi olduğu\nii. Davacı adi ortaklık tarafından inşa edilen bağımsız bölümlerin ortaklar ad",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 82,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)"
+    ]
+  },
+  "metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 08/10/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2023/1367\nKarar No: 2025/753\nKarar Tarihi: 08/10/2025\n\n15- VDDK, E:2023/1367, K:2025/753, 08/10/2025\n(3065 sayılı Katma Değer Vergisi Kanunu, teslim, iade, adi ortaklık, ortaklara\nyapılan satış)\nÖzet:\ni. 3065 sayılı Kanun’un 2. maddesinde teslim tarif edilirken nihai tüketimden\nbahsedilmediği dikkate alındığında teslim için aranan tek koşulun tasarruf hakkının\ndevredilmesi olduğu\nii. Davacı adi ortaklık tarafından inşa edilen bağımsız bölümlerin ortaklar adına\nfatura edilmesi suretiyle satışının da teslim olduğunun kabulü gerektiği, dolayısıyla\nsöz konusu bağımsız bölümlerin ortaklara satışının katma değer vergisinin konusunu\nteşkil ettiği\niii. Bu durumda, ortaklık içi yapılan teslimin gerek katma değer vergisini\ndoğuran olaya gerek yüklenilen katma değer vergisinin iadesine engel oluşturma\nkabiliyetinin bulunmaması karşısında, davacı adi ortaklığın iade talebinin reddine\ndair dava konusu işlemde hukuka uygunluk bulunmadığı",
+  "bolumler": {
+    "baslik": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 08/10/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2023/1367\nKarar No: 2025/753\nKarar Tarihi: 08/10/2025\n\n15- VDDK, E:2023/1367, K:2025/753, 08/10/2025\n(3065 sayılı Katma Değer Vergisi Kanunu, teslim, iade, adi ortaklık, ortaklara\nyapılan satış)",
+    "istemin_konusu": "i. 3065 sayılı Kanun’un 2. maddesinde teslim tarif edilirken nihai tüketimden\nbahsedilmediği dikkate alındığında teslim için aranan tek koşulun tasarruf hakkının\ndevredilmesi olduğu\nii. Davacı adi ortaklık tarafından inşa edilen bağımsız bölümlerin ortaklar adına\nfatura edilmesi suretiyle satışının da teslim olduğunun kabulü gerektiği, dolayısıyla\nsöz konusu bağımsız bölümlerin ortaklara satışının katma değer vergisinin konusunu\nteşkil ettiği\niii. Bu durumda, ortaklık içi yapılan teslimin gerek katma değer vergisini\ndoğuran olaya gerek yüklenilen katma değer vergisinin iadesine engel oluşturma\nkabiliyetinin bulunmaması karşısında, davacı adi ortaklığın iade talebinin reddine\ndair dava konusu işlemde hukuka uygunluk bulunmadığı"
+  },
+  "karakter_sayisi": 1089,
+  "kelime_sayisi": 140,
+  "toplanma_tarihi": "2026-12-02T07:52:51.170275+00:00",
+  "arama_sorgusu": "08/10/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni"
+}

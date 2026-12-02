@@ -1,0 +1,56 @@
+{
+  "karar_id": "danistay-yayin-danistay-vddk-bulten-45-e2024-314-k2025-281",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "vddk-bulten-45-e2024-314-k2025-281",
+  "kaynak_url": "https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/2025-10-08-09-54-9870031.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2024/314",
+  "karar_no": "2025/281",
+  "karar_tarihi": "2025-04-09",
+  "karar_tarihi_tr": "09.04.2025",
+  "yil": 2025,
+  "karar_turu": "İptal / Tam Yargı",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "vergi-hukuku",
+    "tam-yargi-tazminat"
+  ],
+  "anahtar_kelimeler": [
+    "ödeme emri",
+    "şirket",
+    "vergi",
+    "amme",
+    "ortağı",
+    "alacağının",
+    "vergiyi",
+    "doğuran",
+    "borçlarından",
+    "daireleri"
+  ],
+  "mevzuat_atiflari": [
+    "6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun"
+  ],
+  "ozet": "Konu: i. Asıl borçlu şirket adına düzenlenen ödeme emirlerinin tebliğ edildiği tarihten\nsonra bankalar dışında şirketin mal varlığı hakkında usulüne uygun bir araştırmanın\nyapıldığının ortaya konulamaması nedeniyle davacının ortak sıfatıyla takip\nedilmesinde hukuka",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 82,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)"
+    ]
+  },
+  "metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 9/04/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2024/314\nKarar No: 2025/281\nKarar Tarihi: 09/04/2025\n\n15- VDDK, E:2024/314, K:2025/281, 09/04/2025\n(6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, şirket\nortağı, ödeme emri, amme alacağının doğduğu zaman, vergiyi doğuran olay, mal\nvarlığı araştırması )\nÖzet:\ni. Asıl borçlu şirket adına düzenlenen ödeme emirlerinin tebliğ edildiği tarihten\nsonra bankalar dışında şirketin mal varlığı hakkında usulüne uygun bir araştırmanın\nyapıldığının ortaya konulamaması nedeniyle davacının ortak sıfatıyla takip\nedilmesinde hukuka uygunluk bulunmadığı\nii. Vergiyi doğuran olayın gerçekleştiği tarih itibarıyla şirket ortağı olunmasının\nşirket borçlarından sorumlu olmak için yeterli olduğu, verginin tahakkuk ettiği ve\nvadesinin rastladığı tarihte şirket ortağı olunmamasının sorumluluğu etkilemeyeceği,\niii.6183 sayılı Kanun'un 35. maddesinde yer verilen \"amme alacağının doğduğu\nzaman\" kavramından anlaşılması gerekenin \"vergiyi doğuran olay\" olduğu ve\nverginin tahakkuk edip vadesinde ödenmemesinin sadece vergi borcunun kamu\nalacağı niteliğine dönüşmesi ve alacağın 6183 sayılı Kanun hükümleri uyarınca\ntahsiline olanak tanıyan hukuki bir durum olduğu\niv. 6183 sayılı Kanun'un limited şirketlerin amme borçlarından sorumluluğuna\nilişkin 35. maddesinde vergi alacağının, şirket ortaklarından tahsili için öngörülen\n\n10\nsorumluluk tali (ikinci derece) nitelikte olup şirket ortaklarının şirket borçlarından\nsorumlu tutulması konusunda paydaş olma dışında herhangi bir şart\ngetirilmediğinden, ortaklar için öngörülen sorumluluğun kanuni temsilci\nsorumluluğundan farklı olarak hisse oranında ve kusursuz sorumluluk olduğu",
+  "bolumler": {
+    "baslik": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 9/04/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2024/314\nKarar No: 2025/281\nKarar Tarihi: 09/04/2025\n\n15- VDDK, E:2024/314, K:2025/281, 09/04/2025\n(6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, şirket\nortağı, ödeme emri, amme alacağının doğduğu zaman, vergiyi doğuran olay, mal\nvarlığı araştırması )",
+    "istemin_konusu": "i. Asıl borçlu şirket adına düzenlenen ödeme emirlerinin tebliğ edildiği tarihten\nsonra bankalar dışında şirketin mal varlığı hakkında usulüne uygun bir araştırmanın\nyapıldığının ortaya konulamaması nedeniyle davacının ortak sıfatıyla takip\nedilmesinde hukuka uygunluk bulunmadığı\nii. Vergiyi doğuran olayın gerçekleştiği tarih itibarıyla şirket ortağı olunmasının\nşirket borçlarından sorumlu olmak için yeterli olduğu, verginin tahakkuk ettiği ve\nvadesinin rastladığı tarihte şirket ortağı olunmamasının sorumluluğu etkilemeyeceği,\niii.6183 sayılı Kanun'un 35. maddesinde yer verilen \"amme alacağının doğduğu\nzaman\" kavramından anlaşılması gerekenin \"vergiyi doğuran olay\" olduğu ve\nverginin tahakkuk edip vadesinde ödenmemesinin sadece vergi borcunun kamu\nalacağı niteliğine dönüşmesi ve alacağın 6183 sayılı Kanun hükümleri uyarınca\ntahsiline olanak tanıyan hukuki bir durum olduğu\niv. 6183 sayılı Kanun'un limited şirketlerin amme borçlarından sorumluluğuna\nilişkin 35. maddesinde vergi alacağının, şirket ortaklarından tahsili için öngörülen\n\n10\nsorumluluk tali (ikinci derece) nitelikte olup şirket ortaklarının şirket borçlarından\nsorumlu tutulması konusunda paydaş olma dışında herhangi bir şart\ngetirilmediğinden, ortaklar için öngörülen sorumluluğun kanuni temsilci\nsorumluluğundan farklı olarak hisse oranında ve kusursuz sorumluluk olduğu"
+  },
+  "karakter_sayisi": 1773,
+  "kelime_sayisi": 220,
+  "toplanma_tarihi": "2026-12-02T07:52:52.334063+00:00",
+  "arama_sorgusu": "9/04/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni"
+}

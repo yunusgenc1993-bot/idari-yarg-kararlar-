@@ -270,14 +270,14 @@ def _count_phrase(low_text: str, phrase: str) -> int:
 
 def extract_missing_header_fields(text: str) -> Dict[str, str]:
     """Karar metni başlığından Esas No, Karar No, Karar Tarihi ve Daire bilgisini yakalar."""
-    head = text[:1600]
+    head = text[:2000]
     found: Dict[str, str] = {}
 
-    m_esas = re.search(r"Esas\s*(?:No|Sayısı)?\s*[:.]?\s*(\d{4}\s*/\s*\d+)", head, re.IGNORECASE)
+    m_esas = re.search(r"(?:Esas\s*(?:No|Sayısı)?|\bE)\s*[:.]?\s*(\d{4}\s*/\s*\d+)", head, re.IGNORECASE)
     if m_esas:
         found["esas_no"] = re.sub(r"\s+", "", m_esas.group(1))
 
-    m_karar = re.search(r"Karar\s*(?:No|Sayısı)?\s*[:.]?\s*(\d{4}\s*/\s*\d+)", head, re.IGNORECASE)
+    m_karar = re.search(r"(?:Karar\s*(?:No|Sayısı)?|\bK)\s*[:.]?\s*(\d{4}\s*/\s*\d+)", head, re.IGNORECASE)
     if m_karar:
         found["karar_no"] = re.sub(r"\s+", "", m_karar.group(1))
 
@@ -290,13 +290,16 @@ def extract_missing_header_fields(text: str) -> Dict[str, str]:
         found["karar_tarihi"] = m_tarih.group(1)
 
     m_daire = re.search(
-        r"((?:İdare|Vergi)\s+Dava\s+Daireleri\s+Kurulu|İçtihatları\s+Birleştirme\s+Kurulu|"
-        r"Büyük\s+Genel\s+Kurul|\d{1,2}\.\s*Daire(?:si)?)",
+        r"((?:İdare|İdari|Vergi)\s+Dava\s+Daireleri\s+Kurulu|"
+        r"İçtihatları\s+Birleştirme\s+Kurulu|"
+        r"Büyük\s+Genel\s+Kurul|"
+        r"(?:Birinci|İkinci|Üçüncü|Dördüncü|Beşinci|Altıncı|Yedinci|Sekizinci|Dokuzuncu|"
+        r"Onuncu|On\s*birinci|On\s*ikinci|On\s*üçüncü|On\s*dördüncü|On\s*beşinci|\d{1,2}\.)\s*Daire(?:si)?)",
         head,
         re.IGNORECASE,
     )
     if m_daire:
-        found["daire"] = m_daire.group(1).strip()
+        found["daire"] = re.sub(r"\s+", " ", m_daire.group(1)).strip()
 
     return found
 
@@ -662,7 +665,24 @@ def enrich_decision(raw: RawDecisionPayload) -> DecisionRecord:
     karar_turu = detect_decision_type(raw.karar_turu, daire_kodu, text, mahkeme_slug)
     sonuc = detect_outcome(text, sections)
     anahtar_kelimeler = extract_keywords(text, citations)
-    ozet = build_summary(sections, text)
+    if raw.resmi_anahtar_kelimeler:
+        merged_kw: List[str] = []
+        seen_kw = set()
+        for kw in [*raw.resmi_anahtar_kelimeler, *anahtar_kelimeler]:
+            k_clean = re.sub(r"\s+", " ", kw).strip(" -;,.")
+            k_low = _tr_lower(k_clean)
+            if k_clean and k_low not in seen_kw:
+                seen_kw.add(k_low)
+                merged_kw.append(k_clean)
+        anahtar_kelimeler = merged_kw[:12]
+
+    if raw.resmi_ozet and raw.resmi_ozet.strip():
+        ozet = re.sub(r"\s+", " ", raw.resmi_ozet).strip()
+        if len(ozet) > 750:
+            ozet = ozet[:747].rstrip(" ,;:") + "..."
+    else:
+        ozet = build_summary(sections, text)
+
     emsal = analyze_precedent(daire_kodu, mahkeme_slug, karar_turu, text, sections)
 
     safe_doc_id = slugify_tr(raw.kaynak_belge_id)

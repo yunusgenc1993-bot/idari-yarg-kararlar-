@@ -1,0 +1,46 @@
+{
+  "karar_id": "danistay-yayin-danistay-ibk-bulten-092-2021-12-30-12-06-2514923",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "ibk-bulten-092-2021-12-30-12-06-2514923",
+  "kaynak_url": "https://danistay.gov.tr/assets/pdf/upload/2021-12-30-12-06-2514923.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "İçtihatları Birleştirme Kurulu",
+  "daire_kodu": "IBK",
+  "daire_slug": "ibk",
+  "esas_no": "",
+  "karar_no": "",
+  "karar_tarihi": null,
+  "karar_tarihi_tr": null,
+  "yil": null,
+  "karar_turu": "İçtihatların Birleştirilmesi",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "ictihat-birlestirme"
+  ],
+  "anahtar_kelimeler": [
+    "kaynak"
+  ],
+  "mevzuat_atiflari": [],
+  "ozet": "narak alınması gerektiği hakkında.",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "baglayici",
+    "emsal_skoru": 98,
+    "emsal_vurgulari": [
+      "T.C. DANIŞTAY İÇTİHATLARI BİRLEŞTİRME KURULU Kaynak PDF: https://danistay.gov.tr/assets/pdf/upload/2021-12-30-12-06-2514923.pdf ÖZET: narak alınması gerektiği hakkında."
+    ],
+    "nedenler": [
+      "Danıştay İçtihatları Birleştirme Kurulu kararı (bağlayıcı içtihat)"
+    ]
+  },
+  "metin": "T.C.\nDANIŞTAY İÇTİHATLARI BİRLEŞTİRME KURULU\nKaynak PDF: https://danistay.gov.tr/assets/pdf/upload/2021-12-30-12-06-2514923.pdf\n\nÖZET:\nnarak alınması gerektiği hakkında.\n\n(Not: Orijinal Resmî Gazete PDF'i taranmış görüntü biçimindedir; tam metin için kaynak PDF'e bakınız.)",
+  "bolumler": {
+    "baslik": "T.C.\nDANIŞTAY İÇTİHATLARI BİRLEŞTİRME KURULU\nKaynak PDF: https://danistay.gov.tr/assets/pdf/upload/2021-12-30-12-06-2514923.pdf",
+    "istemin_konusu": "narak alınması gerektiği hakkında.\n\n(Not: Orijinal Resmî Gazete PDF'i taranmış görüntü biçimindedir; tam metin için kaynak PDF'e bakınız.)"
+  },
+  "karakter_sayisi": 273,
+  "kelime_sayisi": 27,
+  "toplanma_tarihi": "2026-12-02T08:00:29.055476+00:00",
+  "arama_sorgusu": "Danıştay İBK Karar Bülteni (1965-2024)"
+}

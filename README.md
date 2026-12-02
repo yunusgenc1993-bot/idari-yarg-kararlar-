@@ -7,6 +7,11 @@ Türk idari yargı kararlarını (**Danıştay**, **Uyuşmazlık Mahkemesi** ve 
 ## Temel Özellikler
 
 - **Çoklu Açık Kaynak Toplayıcılar**
+  - **Danıştay Yayınları (`collect-yayinlar`)**:
+    - **VDDK Kararlar Bültenleri** (Vergi Dava Daireleri Kurulu resmi karar özet bültenleri — 49+ sayı)
+    - **İçtihatları Birleştirme Kurulu (İBK) Karar Bülteni (1965–2024)** (bağlayıcı İBK tam metin karar PDF arşivi)
+    - **T.C. Danıştay Kararlar Dergisi** (2019–Günümüz, tam metin kararlar + resmî `Anahtar Kelimeler` ve `Özeti`)
+    - **Danıştay Güncel Kararlar Arşivi** (resmî özet + tam karar PDF)
   - **Adalet Bakanlığı Bedesten API (`bedesten`)**: Danıştay'ın 27 dairesi ve kurulu (`D1`–`D17`, `IDDK`, `VDDK`, `IBK`, `DBGK`, `IIK`, `AYIM`), kesin cümle arama ve ISO 8601 tarih aralığı filtreleme.
   - **Danıştay Karar Arama Portalı (`danistay`)**: `karararama.danistay.gov.tr` üzerinden anahtar kelime, daire, mevzuat numarası ve madde filtreleme.
   - **Uyuşmazlık Mahkemesi (`uyusmazlik`)**: İdari yargı / adli yargı görev uyuşmazlığı kararlarını PDF'ten tam metne dönüştürme.
@@ -90,13 +95,24 @@ Desteklenen tüm daire kodlarını görmek için:
 uv run idari-yargi chambers
 ```
 
-### 2. Hazır Şablonla Çoklu Konu Toplama
+### 2. Danıştay Yayınları'ndan Karar Toplama (VDDK Bültenleri + İBK Bülteni + Kararlar Dergisi + Güncel Kararlar)
+
+```bash
+# Vergi Daireleri (VDDK, 3., 4., 7., 9. Daire) ve İBK kararlarını Danıştay Yayınları'ndan çek
+uv run idari-yargi collect-yayinlar --vddk-bulten 49 --ibk-bulten 120 --kararlar-dergisi 5 --guncel-kararlar 40 --sadece-vergi-ve-ibk
+
+# Tüm daireleri (idari + vergi) çekmek için
+uv run idari-yargi collect-yayinlar --vddk-bulten 10 --ibk-bulten 120 --kararlar-dergisi 3 --guncel-kararlar 30 --tum-daireler
+```
+
+### 3. Hazır Şablonla Çoklu Konu Toplama
 
 `configs/default_queries.yaml` içindeki hazır sorgu setlerini çalıştırabilirsiniz:
 
 ```bash
-uv run idari-yargi collect-preset --preset danistay-emsal-baslangic
+uv run idari-yargi collect-preset --preset vergi-ve-ibk
 uv run idari-yargi collect-preset --preset danistay-ibk
+uv run idari-yargi collect-preset --preset danistay-emsal-baslangic
 uv run idari-yargi collect-preset --preset uyusmazlik-gorev
 ```
 

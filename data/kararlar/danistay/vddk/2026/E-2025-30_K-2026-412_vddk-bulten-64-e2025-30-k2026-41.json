@@ -1,0 +1,58 @@
+{
+  "karar_id": "danistay-yayin-danistay-vddk-bulten-64-e2025-30-k2026-412",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "vddk-bulten-64-e2025-30-k2026-412",
+  "kaynak_url": "https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/2026-10-30-05-39-0183072.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2025/30",
+  "karar_no": "2026/412",
+  "karar_tarihi": "2026-06-10",
+  "karar_tarihi_tr": "10.06.2026",
+  "yil": 2026,
+  "karar_turu": "İptal / Tam Yargı",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "vergi-hukuku"
+  ],
+  "anahtar_kelimeler": [
+    "ödeme emri",
+    "vergi",
+    "tarh",
+    "daireleri",
+    "defter",
+    "ibraz",
+    "resen",
+    "borcum",
+    "yoktur",
+    "iddiası"
+  ],
+  "mevzuat_atiflari": [
+    "6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun",
+    "213 sayılı Vergi Usul Kanunu"
+  ],
+  "ozet": "Konu: i. Olayda, davacının yasal defter ve belgelerinin ibrazına ilişkin yazılara ilişkin\ntebliğ işlemlerinin 213 sayılı Kanun’un 102. maddesinde belirlenen usule uygun\nbiçimde gerçekleştirilmemesi nedeniyle ibraz ödevinin yerine getirilmemesinden\nkaynaklanan resen",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 82,
+    "emsal_vurgulari": [
+      "Tarh işlemindeki belirtilen sakatlık, dava konusu ödeme emrini sebep unsuru yönünden hukuka aykırı hale getirdiğinden bu durumun, 6183 sayılı Kanun’un 58. maddesinde kuralına yer verilen “borcum yoktur” iddiası kapsamında değerlendirilmesinin gerektiği 7"
+    ],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)"
+    ]
+  },
+  "metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 10/06/2026 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2025/30\nKarar No: 2026/412\nKarar Tarihi: 10/06/2026\n\n11- VDDK, E:2025/30, K:2026/412, 10/06/2026\n(6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, 213 sayılı\nVergi Usul Kanunu, defter ve belge ibraz yazısı, tebligat, resen tarh nedeni,\n“borcum yoktur” iddiası)\nÖzet:\ni. Olayda, davacının yasal defter ve belgelerinin ibrazına ilişkin yazılara ilişkin\ntebliğ işlemlerinin 213 sayılı Kanun’un 102. maddesinde belirlenen usule uygun\nbiçimde gerçekleştirilmemesi nedeniyle ibraz ödevinin yerine getirilmemesinden\nkaynaklanan resen tarh nedeninin oluşmadığının anlaşıldığı\nii. Tarh işlemindeki belirtilen sakatlık, dava konusu ödeme emrini sebep\nunsuru yönünden hukuka aykırı hale getirdiğinden bu durumun, 6183 sayılı\nKanun’un 58. maddesinde kuralına yer verilen “borcum yoktur” iddiası kapsamında\ndeğerlendirilmesinin gerektiği\n\n7",
+  "bolumler": {
+    "baslik": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 10/06/2026 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2025/30\nKarar No: 2026/412\nKarar Tarihi: 10/06/2026\n\n11- VDDK, E:2025/30, K:2026/412, 10/06/2026\n(6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, 213 sayılı\nVergi Usul Kanunu, defter ve belge ibraz yazısı, tebligat, resen tarh nedeni,\n“borcum yoktur” iddiası)",
+    "istemin_konusu": "i. Olayda, davacının yasal defter ve belgelerinin ibrazına ilişkin yazılara ilişkin\ntebliğ işlemlerinin 213 sayılı Kanun’un 102. maddesinde belirlenen usule uygun\nbiçimde gerçekleştirilmemesi nedeniyle ibraz ödevinin yerine getirilmemesinden\nkaynaklanan resen tarh nedeninin oluşmadığının anlaşıldığı\nii. Tarh işlemindeki belirtilen sakatlık, dava konusu ödeme emrini sebep\nunsuru yönünden hukuka aykırı hale getirdiğinden bu durumun, 6183 sayılı\nKanun’un 58. maddesinde kuralına yer verilen “borcum yoktur” iddiası kapsamında\ndeğerlendirilmesinin gerektiği\n\n7"
+  },
+  "karakter_sayisi": 990,
+  "kelime_sayisi": 126,
+  "toplanma_tarihi": "2026-12-02T07:52:48.753596+00:00",
+  "arama_sorgusu": "10/06/2026 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni"
+}

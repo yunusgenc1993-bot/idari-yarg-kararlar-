@@ -13,9 +13,11 @@ from rich.table import Table
 
 from .chambers import DANISTAY_CHAMBERS
 from .collectors import (
+    TAX_AND_IBK_CHAMBERS,
     BedestenDanistayCollector,
     CaptchaRequiredError,
     DanistayPortalCollector,
+    DanistayYayinlariCollector,
     RateLimitError,
     UyusmazlikCollector,
     import_local_decisions,
@@ -210,6 +212,112 @@ def collect_preset_cmd(
     console.print(
         f"\n[bold green]Şablon tamamlandı:[/bold green] {total_saved} yeni karar eklendi. "
         f"Toplam veri seti: {summary['karar_sayisi']} karar / {summary['chunk_sayisi']} RAG parçası."
+    )
+
+
+@app.command("collect-yayinlar")
+def collect_yayinlar_cmd(
+    vddk_bulten: int = typer.Option(
+        20, "--vddk-bulten", min=0, max=60, help="İndirilecek VDDK Kararlar Bülteni sayısı"
+    ),
+    kararlar_dergisi: int = typer.Option(
+        4, "--kararlar-dergisi", min=0, max=25, help="İndirilecek Danıştay Kararlar Dergisi sayısı"
+    ),
+    guncel_kararlar: int = typer.Option(
+        30, "--guncel-kararlar", min=0, max=250, help="İndirilecek Güncel Kararlar azami sayısı"
+    ),
+    ibk_bulten: int = typer.Option(
+        120, "--ibk-bulten", min=0, max=200, help="İBK Karar Bülteninden (1965-2024) indirilecek azami karar sayısı"
+    ),
+    sadece_vergi_ve_ibk: bool = typer.Option(
+        True,
+        "--sadece-vergi-ve-ibk/--tum-daireler",
+        help="Dergi ve güncel kararlarda yalnızca Vergi Daireleri (VDDK, D3, D4, D7, D9) ve İBK kararlarını al",
+    ),
+    delay: float = typer.Option(1.0, "--delay", help="İstekler arası bekleme süresi (saniye)"),
+    data_dir: Path = typer.Option(Path("data"), "--data-dir", help="Veri klasörü"),
+) -> None:
+    """Danıştay Yayınları (VDDK Bültenleri, Kararlar Dergisi, Güncel Kararlar) üzerinden karar toplar."""
+
+    async def _run() -> int:
+        repo = DecisionRepository(data_dir)
+        skip_ids = repo.existing_source_ids("danistay-yayin")
+        saved = 0
+
+        async with DanistayYayinlariCollector(request_delay_s=delay) as collector:
+            if vddk_bulten > 0:
+                console.print(
+                    f"[bold blue]1/3 VDDK Kararlar Bültenleri[/bold blue] (son {vddk_bulten} sayı)..."
+                )
+                b_cnt = 0
+                async for raw in collector.collect_vddk_bulletins(
+                    max_issues=vddk_bulten, skip_ids=skip_ids
+                ):
+                    rec = enrich_decision(raw)
+                    repo.save(rec)
+                    skip_ids.add(raw.kaynak_belge_id)
+                    saved += 1
+                    b_cnt += 1
+                console.print(f"  [green]✓[/green] VDDK Bültenlerinden {b_cnt} karar eklendi.")
+
+            if guncel_kararlar > 0:
+                console.print(
+                    f"[bold blue]2/3 Danıştay Güncel Kararlar[/bold blue] (limit={guncel_kararlar})..."
+                )
+                g_cnt = 0
+                async for raw in collector.collect_guncel_kararlar(
+                    only_tax_or_ibk=sadece_vergi_ve_ibk,
+                    limit=guncel_kararlar,
+                    skip_ids=skip_ids,
+                ):
+                    rec = enrich_decision(raw)
+                    repo.save(rec)
+                    skip_ids.add(raw.kaynak_belge_id)
+                    saved += 1
+                    g_cnt += 1
+                console.print(f"  [green]✓[/green] Güncel Kararlardan {g_cnt} karar eklendi.")
+
+            if kararlar_dergisi > 0:
+                console.print(
+                    f"[bold blue]3/3 Danıştay Kararlar Dergisi[/bold blue] (son {kararlar_dergisi} sayı)..."
+                )
+                d_cnt = 0
+                allowed = TAX_AND_IBK_CHAMBERS if sadece_vergi_ve_ibk else None
+                async for raw in collector.collect_kararlar_dergisi(
+                    max_issues=kararlar_dergisi,
+                    allowed_chambers=allowed,
+                    skip_ids=skip_ids,
+                ):
+                    rec = enrich_decision(raw)
+                    repo.save(rec)
+                    skip_ids.add(raw.kaynak_belge_id)
+                    saved += 1
+                    d_cnt += 1
+                console.print(f"  [green]✓[/green] Kararlar Dergisinden {d_cnt} karar eklendi.")
+
+            if ibk_bulten > 0:
+                console.print(
+                    f"[bold blue]4/4 Danıştay İBK Karar Bülteni (1965-2024)[/bold blue] (limit={ibk_bulten})..."
+                )
+                i_cnt = 0
+                async for raw in collector.collect_ibk_bulteni(
+                    limit=ibk_bulten, skip_ids=skip_ids
+                ):
+                    rec = enrich_decision(raw)
+                    repo.save(rec)
+                    skip_ids.add(raw.kaynak_belge_id)
+                    saved += 1
+                    i_cnt += 1
+                console.print(f"  [green]✓[/green] İBK Bülteninden {i_cnt} bağlayıcı karar eklendi.")
+
+        return saved
+
+    saved = asyncio.run(_run())
+    summary = export_all_datasets(DecisionRepository(data_dir))
+    console.print(
+        f"[bold green]Danıştay Yayınları tamamlandı:[/bold green] {saved} yeni karar eklendi. "
+        f"Toplam: {summary['karar_sayisi']} karar, {summary['chunk_sayisi']} RAG parçası, "
+        f"{summary['emsal_sayisi']} emsal."
     )
 
 

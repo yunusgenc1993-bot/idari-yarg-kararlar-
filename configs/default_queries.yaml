@@ -24,6 +24,33 @@ presets:
         chamber: IDDK
         topic_hint: yurutmenin-durdurulmasi
 
+  vergi-ve-ibk:
+    description: "Danıştay Vergi Daireleri (VDDK, 3., 4., 7., 9. Daire) ve İçtihatları Birleştirme Kurulu (İBK) kararları"
+    source: bedesten
+    limit_per_query: 10
+    queries:
+      - phrase: "vergi"
+        chamber: IBK
+        topic_hint: vergi-hukuku
+      - phrase: "içtihatların birleştirilmesi"
+        chamber: IBK
+        topic_hint: ictihat-birlestirme
+      - phrase: "vergi ziyaı tarhiyat"
+        chamber: VDDK
+        topic_hint: vergi-hukuku
+      - phrase: "katma değer vergisi indirim"
+        chamber: D3
+        topic_hint: vergi-hukuku
+      - phrase: "kurumlar vergisi gelir vergisi"
+        chamber: D4
+        topic_hint: vergi-hukuku
+      - phrase: "özel tüketim vergisi gümrük"
+        chamber: D7
+        topic_hint: vergi-hukuku
+      - phrase: "ödeme emri zamanaşımı vergi"
+        chamber: D9
+        topic_hint: vergi-hukuku
+
   danistay-ibk:
     description: "Danıştay İçtihatları Birleştirme Kurulu bağlayıcı emsal kararları"
     source: bedesten

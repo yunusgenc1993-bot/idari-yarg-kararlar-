@@ -81,29 +81,37 @@ class BedestenDanistayCollector:
     async def close(self) -> None:
         await self._client.aclose()
 
-    async def _post_json(self, endpoint: str, payload: Dict[str, Any]) -> Dict[str, Any]:
-        await self._bucket.acquire()
-        resp = await self._client.post(endpoint, json=payload)
+    async def _post_json(
+        self, endpoint: str, payload: Dict[str, Any], *, max_retries: int = 2
+    ) -> Dict[str, Any]:
+        for attempt in range(max_retries + 1):
+            await self._bucket.acquire()
+            resp = await self._client.post(endpoint, json=payload)
 
-        if resp.status_code == 429:
-            retry_raw = resp.headers.get("Retry-After", "30")
-            try:
-                retry_after = float(retry_raw)
-            except ValueError:
-                retry_after = 30.0
-            self._bucket.pause_for(retry_after + 0.5)
-            raise RateLimitError(
-                f"Bedesten hız sınırına ulaşıldı (HTTP 429). {retry_after:.0f} sn bekleyin.",
-                retry_after=retry_after,
-            )
+            if resp.status_code == 429:
+                retry_raw = resp.headers.get("Retry-After", "25")
+                try:
+                    retry_after = float(retry_raw)
+                except ValueError:
+                    retry_after = 25.0
+                self._bucket.pause_for(retry_after + 1.0)
+                if attempt < max_retries:
+                    logger.info("Bedesten 429 -> %.1f sn beklenip tekrar deneniyor...", retry_after + 1.0)
+                    continue
+                raise RateLimitError(
+                    f"Bedesten hız sınırına ulaşıldı (HTTP 429). {retry_after:.0f} sn bekleyin.",
+                    retry_after=retry_after,
+                )
 
-        resp.raise_for_status()
-        text_preview = resp.text[:500]
-        if "DisplayCaptcha" in text_preview or "captcha" in text_preview.lower():
-            raise CaptchaRequiredError(
-                "Bedesten sunucusu CAPTCHA doğrulaması istedi. İşlem güvenli şekilde durduruldu."
-            )
-        return resp.json()
+            resp.raise_for_status()
+            text_preview = resp.text[:500]
+            if "DisplayCaptcha" in text_preview or "captcha" in text_preview.lower():
+                raise CaptchaRequiredError(
+                    "Bedesten sunucusu CAPTCHA doğrulaması istedi. İşlem güvenli şekilde durduruldu."
+                )
+            return resp.json()
+
+        raise RateLimitError("Bedesten isteği hız sınırı nedeniyle tamamlanamadı.", retry_after=30.0)
 
     async def search_page(
         self,

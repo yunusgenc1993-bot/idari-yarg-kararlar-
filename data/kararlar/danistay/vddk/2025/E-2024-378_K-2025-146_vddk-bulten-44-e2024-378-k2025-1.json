@@ -1,0 +1,56 @@
+{
+  "karar_id": "danistay-yayin-danistay-vddk-bulten-44-e2024-378-k2025-146",
+  "kaynak": "danistay-yayin",
+  "kaynak_belge_id": "vddk-bulten-44-e2024-378-k2025-146",
+  "kaynak_url": "https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/2025-08-05-04-22-1887198.pdf",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2024/378",
+  "karar_no": "2025/146",
+  "karar_tarihi": "2025-03-19",
+  "karar_tarihi_tr": "19.03.2025",
+  "yil": 2025,
+  "karar_turu": "İptal / Tam Yargı",
+  "sonuc": "Belirtilmemiş",
+  "konular": [
+    "vergi-hukuku"
+  ],
+  "anahtar_kelimeler": [
+    "vergi ziyaı",
+    "payı",
+    "gelir",
+    "vergisi",
+    "sahte",
+    "fatura",
+    "tevkifat",
+    "ortaklara",
+    "dağıtılabilir",
+    "stopaj"
+  ],
+  "mevzuat_atiflari": [
+    "213 sayılı Vergi Usul Kanunu",
+    "193 sayılı Gelir Vergisi Kanunu"
+  ],
+  "ozet": "Konu: i. Kâr payının hesaplanmasında dikkate alınacak unsurlar düşüldükten sonra\nhesaplanan kâr payı, “dağıtılabilir net kâr payı” değil “dağıtılabilir brüt kâr payı”\nolduğundan, bu şekilde hesaplanan kâr payının gelir (stopaj) vergisi matrahına esas\nteşkil ettiği\ni",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 82,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)"
+    ]
+  },
+  "metin": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 19/03/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2024/378\nKarar No: 2025/146\nKarar Tarihi: 19/03/2025\n\n9- VDDK, E:2024/378, K:2025/146, 19/03/2025\n(213 sayılı Vergi Usul Kanunu, 193 sayılı Gelir Vergisi Kanunu, sahte fatura\nkullanma, ortaklara fiilen kâr dağıtımı, dağıtılabilir net kâr payı, brüte iblağ,\ntevkifat, verginin üç katı tutarında kesilen vergi ziyaı cezası)\nÖzet:\ni. Kâr payının hesaplanmasında dikkate alınacak unsurlar düşüldükten sonra\nhesaplanan kâr payı, “dağıtılabilir net kâr payı” değil “dağıtılabilir brüt kâr payı”\nolduğundan, bu şekilde hesaplanan kâr payının gelir (stopaj) vergisi matrahına esas\nteşkil ettiği\nii. Davalı idarece kayıt ve beyan dışı bırakılan hasılata ilave bir ekonomik\nkaynağın elde edildiğine ve bu kaynağın ortaklara dağıtıldığına dair yapılmış\n\n7\nherhangi bir tespit bulunmadığından tarh edilen kurumlar vergisi düşüldükten sonra\nbulunan fark kârın “net kâr payı” olduğunun kabulü ile brüte iblağ edilmesi suretiyle\ntespit edilen matrahın bu kısmında hukuka uygunluk bulunmadığı\niii. Sahte fatura kullanmak suretiyle kurumlar vergisi yönünden vergi kaybına\nsebebiyet verilmesinin, tek başına, tevkifat yükümlülüğünü yerine getirmeme\neyleminin 213 sayılı Kanun’un 359. maddesinde sayılan tipiklikte olduğunun ve sahte\nfatura kullanma eylemi ile gelir (stopaj) vergisinin ziyaa uğratıldığının kabulüne\nimkân vermediği, elde edilen kazancın ortaklara dağıtıldığını gizlemek ve kâr\ndağıtımından doğan tevkifat yükümlülüğünden kaçınmak amacıyla sahte fatura\nkullanıldığına dair hususun somut olarak ortaya konulamadığı anlaşıldığından\ntevkifat yükümlülüğünün yerine getirilmemesi nedeniyle ziyaa uğratılan gelir (stopaj)\nvergisinin üç katı tutarında ceza kesilebilmesi için gerekli yasal şartların oluşmadığı",
+  "bolumler": {
+    "baslik": "T.C.\nDANIŞTAY VERGİ DAVA DAİRELERİ KURULU\nKaynak Yayın: 19/03/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni\nEsas No: 2024/378\nKarar No: 2025/146\nKarar Tarihi: 19/03/2025\n\n9- VDDK, E:2024/378, K:2025/146, 19/03/2025\n(213 sayılı Vergi Usul Kanunu, 193 sayılı Gelir Vergisi Kanunu, sahte fatura\nkullanma, ortaklara fiilen kâr dağıtımı, dağıtılabilir net kâr payı, brüte iblağ,\ntevkifat, verginin üç katı tutarında kesilen vergi ziyaı cezası)",
+    "istemin_konusu": "i. Kâr payının hesaplanmasında dikkate alınacak unsurlar düşüldükten sonra\nhesaplanan kâr payı, “dağıtılabilir net kâr payı” değil “dağıtılabilir brüt kâr payı”\nolduğundan, bu şekilde hesaplanan kâr payının gelir (stopaj) vergisi matrahına esas\nteşkil ettiği\nii. Davalı idarece kayıt ve beyan dışı bırakılan hasılata ilave bir ekonomik\nkaynağın elde edildiğine ve bu kaynağın ortaklara dağıtıldığına dair yapılmış\n\n7\nherhangi bir tespit bulunmadığından tarh edilen kurumlar vergisi düşüldükten sonra\nbulunan fark kârın “net kâr payı” olduğunun kabulü ile brüte iblağ edilmesi suretiyle\ntespit edilen matrahın bu kısmında hukuka uygunluk bulunmadığı\niii. Sahte fatura kullanmak suretiyle kurumlar vergisi yönünden vergi kaybına\nsebebiyet verilmesinin, tek başına, tevkifat yükümlülüğünü yerine getirmeme\neyleminin 213 sayılı Kanun’un 359. maddesinde sayılan tipiklikte olduğunun ve sahte\nfatura kullanma eylemi ile gelir (stopaj) vergisinin ziyaa uğratıldığının kabulüne\nimkân vermediği, elde edilen kazancın ortaklara dağıtıldığını gizlemek ve kâr\ndağıtımından doğan tevkifat yükümlülüğünden kaçınmak amacıyla sahte fatura\nkullanıldığına dair hususun somut olarak ortaya konulamadığı anlaşıldığından\ntevkifat yükümlülüğünün yerine getirilmemesi nedeniyle ziyaa uğratılan gelir (stopaj)\nvergisinin üç katı tutarında ceza kesilebilmesi için gerekli yasal şartların oluşmadığı"
+  },
+  "karakter_sayisi": 1853,
+  "kelime_sayisi": 239,
+  "toplanma_tarihi": "2026-12-02T07:52:52.743534+00:00",
+  "arama_sorgusu": "19/03/2025 tarihli Danıştay Vergi Dava Daireleri Kurulu Gündemine Ait Kararlar Bülteni"
+}

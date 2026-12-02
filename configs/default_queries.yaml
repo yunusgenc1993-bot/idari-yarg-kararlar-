@@ -1,0 +1,44 @@
+# Örnek Toplu Veri Toplama Şablonları (idari-yargi collect-preset --preset <ad>)
+presets:
+  danistay-emsal-baslangic:
+    description: "Danıştay Kurul ve dairelerinden temel idari hukuk alanlarında başlangıç seti"
+    source: bedesten
+    limit_per_query: 10
+    queries:
+      - phrase: '"imar planı" iptal'
+        chamber: D6
+        topic_hint: imar-hukuku
+      - phrase: '"disiplin cezası" memur'
+        chamber: D12
+        topic_hint: memur-disiplin
+      - phrase: '"kamu ihale" iptal'
+        chamber: D13
+        topic_hint: kamu-ihale
+      - phrase: '"vergi ziyaı" tarhiyat'
+        chamber: VDDK
+        topic_hint: vergi-hukuku
+      - phrase: '"hizmet kusuru" tazminat'
+        chamber: IDDK
+        topic_hint: tam-yargi-tazminat
+      - phrase: '"yürütmenin durdurulması" telafisi güç'
+        chamber: IDDK
+        topic_hint: yurutmenin-durdurulmasi
+
+  danistay-ibk:
+    description: "Danıştay İçtihatları Birleştirme Kurulu bağlayıcı emsal kararları"
+    source: bedesten
+    limit_per_query: 20
+    queries:
+      - phrase: "içtihatların birleştirilmesi"
+        chamber: IBK
+        topic_hint: ictihat-birlestirme
+
+  uyusmazlik-gorev:
+    description: "Uyuşmazlık Mahkemesi idari yargı / adli yargı görev uyuşmazlığı kararları"
+    source: uyusmazlik
+    limit_per_query: 10
+    queries:
+      - phrase: "idari yargı"
+        topic_hint: gorev-uyusmazligi
+      - phrase: "tam yargı davası"
+        topic_hint: gorev-uyusmazligi

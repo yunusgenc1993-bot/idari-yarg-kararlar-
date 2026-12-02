@@ -1,0 +1,150 @@
+"""Zenginleştirme, klasör depolama ve dışa aktarım boru hattı birim testleri."""
+
+from __future__ import annotations
+
+import csv
+import json
+from pathlib import Path
+
+from idari_yargi.chambers import normalize_court_and_chamber, resolve_chamber_api_name, slugify_tr
+from idari_yargi.collectors.local_importer import import_local_decisions
+from idari_yargi.enrichment import enrich_decision
+from idari_yargi.exporter import export_all_datasets
+from idari_yargi.models import RawDecisionPayload
+from idari_yargi.storage import DecisionRepository
+
+SAMPLE_IDDK_TEXT = """
+T.C.
+DANIŞTAY
+İDARE DAVA DAİRELERİ KURULU
+Esas No: 2024/1120
+Karar No: 2025/412
+Karar Tarihi: 18.02.2025
+
+İSTEMİN KONUSU
+Ankara ili Çankaya ilçesi 1/1000 ölçekli uygulama imar planı değişikliğinin iptali istemiyle açılan davada,
+bölge idare mahkemesi ısrar kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ
+İlk derece mahkemesi 3194 sayılı İmar Kanunu'nun 8. maddesi uyarınca kamu yararı bulunmadığı gerekçesiyle
+dava konusu işlemin iptaline karar vermiştir.
+
+HUKUKİ DEĞERLENDİRME
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesi ve Anayasa'nın 125. maddesi uyarınca idarenin her türlü
+eylem ve işlemlerine karşı yargı yolu açıktır. Yerleşik içtihat gereği, imar planı değişikliklerinin şehircilik
+ilkeleri, planlama esasları ve kamu yararı ölçütlerine uygun olması zorunludur. Hukuki güvenlik ilkesi ve
+ölçülülük ilkesi gözetilmeksizin tesis edilen imar planı değişikliği hukuka aykırıdır.
+
+KARAR SONUCU
+Açıklanan nedenlerle, davalı idarenin temyiz isteminin reddine, ısrar kararının ONANMASINA oybirliği ile karar verildi.
+""".strip()
+
+
+def test_chamber_normalization_and_slugs() -> None:
+    assert resolve_chamber_api_name("D6") == "6. Daire"
+    assert resolve_chamber_api_name("IDDK") == "İdare Dava Daireleri Kurulu"
+    assert slugify_tr("İdare Dava Daireleri Kurulu") == "idare-dava-daireleri-kurulu"
+
+    mahkeme, m_slug, daire, code, d_slug = normalize_court_and_chamber(
+        "Danıştay", "İdare Dava Daireleri Kurulu"
+    )
+    assert (mahkeme, m_slug, daire, code, d_slug) == (
+        "Danıştay",
+        "danistay",
+        "İdare Dava Daireleri Kurulu",
+        "IDDK",
+        "iddk",
+    )
+
+    m2, m2_slug, d2, c2, d2_slug = normalize_court_and_chamber("Danıştay", "6. Daire")
+    assert (m2, m2_slug, d2, c2, d2_slug) == ("Danıştay", "danistay", "6. Daire", "D6", "6-daire")
+
+
+def test_enrichment_pipeline_extracts_metadata_topics_summary_and_precedent() -> None:
+    raw = RawDecisionPayload(
+        kaynak="bedesten",
+        kaynak_belge_id="99887766",
+        kaynak_url="https://mevzuat.adalet.gov.tr/ictihat/99887766",
+        mahkeme="Danıştay",
+        daire="İdare Dava Daireleri Kurulu",
+        metin=SAMPLE_IDDK_TEXT,
+        arama_sorgusu='"imar planı" iptal',
+    )
+
+    rec = enrich_decision(raw)
+    assert rec.daire_kodu == "IDDK"
+    assert rec.daire_slug == "iddk"
+    assert rec.esas_no == "2024/1120"
+    assert rec.karar_no == "2025/412"
+    assert rec.karar_tarihi == "2025-02-18"
+    assert rec.yil == 2025
+    assert rec.sonuc == "Onama"
+    assert "imar-hukuku" in rec.konular
+    assert any("3194 sayılı" in c for c in rec.mevzuat_atiflari)
+    assert any("2577 sayılı" in c for c in rec.mevzuat_atiflari)
+    assert any("Anayasa m. 125" in c for c in rec.mevzuat_atiflari)
+    assert rec.emsal.emsal_mi is True
+    assert rec.emsal.emsal_seviyesi in {"yuksek", "baglayici"}
+    assert rec.emsal.emsal_skoru >= 82
+    assert len(rec.emsal.emsal_vurgulari) >= 1
+    assert "Konu:" in rec.ozet
+
+
+def test_storage_and_export_all_formats(tmp_path: Path) -> None:
+    repo = DecisionRepository(tmp_path / "data")
+    raw = RawDecisionPayload(
+        kaynak="bedesten",
+        kaynak_belge_id="doc-001",
+        kaynak_url="https://mevzuat.adalet.gov.tr/ictihat/doc-001",
+        mahkeme="Danıştay",
+        daire="İdare Dava Daireleri Kurulu",
+        metin=SAMPLE_IDDK_TEXT,
+    )
+    rec = enrich_decision(raw)
+    saved_path = repo.save(rec)
+
+    assert saved_path.exists()
+    assert "danistay" in saved_path.parts
+    assert "iddk" in saved_path.parts
+    assert "2025" in saved_path.parts
+    assert "doc-001" in repo.existing_source_ids("bedesten")
+
+    res = export_all_datasets(repo, chunk_size=400, chunk_overlap=60)
+    assert res["karar_sayisi"] == 1
+    assert res["chunk_sayisi"] >= 2
+    assert res["emsal_sayisi"] == 1
+
+    # JSONL doğrulama
+    jsonl_lines = (tmp_path / "data/exports/kararlar.jsonl").read_text(encoding="utf-8").splitlines()
+    assert len(jsonl_lines) == 1
+    assert json.loads(jsonl_lines[0])["karar_id"] == rec.karar_id
+
+    # CSV doğrulama (UTF-8 BOM)
+    with (tmp_path / "data/exports/kararlar.csv").open("r", encoding="utf-8-sig") as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows) == 1
+    assert rows[0]["daire_kodu"] == "IDDK"
+    assert rows[0]["emsal_mi"] == "True"
+
+    # RAG chunks doğrulama
+    chunk_lines = (
+        (tmp_path / "data/exports/rag_chunks.jsonl").read_text(encoding="utf-8").splitlines()
+    )
+    first_chunk = json.loads(chunk_lines[0])
+    assert first_chunk["karar_id"] == rec.karar_id
+    assert first_chunk["emsal_mi"] is True
+    assert "imar-hukuku" in first_chunk["konular"]
+
+
+def test_local_importer_reads_txt(tmp_path: Path) -> None:
+    sample_file = tmp_path / "idare_karar.txt"
+    sample_file.write_text(SAMPLE_IDDK_TEXT, encoding="utf-8")
+
+    items = list(
+        import_local_decisions(
+            tmp_path, default_court="İdare Mahkemesi", default_chamber="Ankara 5. İdare Mahkemesi"
+        )
+    )
+    assert len(items) == 1
+    assert items[0].kaynak == "yerel"
+    assert items[0].mahkeme == "İdare Mahkemesi"

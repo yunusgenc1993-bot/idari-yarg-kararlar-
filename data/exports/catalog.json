@@ -1,0 +1,29 @@
+{
+  "guncelleme_tarihi": "2026-12-02T07:28:47.769062+00:00",
+  "toplam_karar": 2,
+  "toplam_rag_chunk": 82,
+  "toplam_emsal_karar": 2,
+  "toplam_kelime": 8127,
+  "mahkeme_dagilimi": {
+    "Danıştay": 2
+  },
+  "daire_dagilimi": {
+    "Danıştay / İdare Dava Daireleri Kurulu": 2
+  },
+  "yil_dagilimi": {
+    "2026": 2
+  },
+  "konu_dagilimi": {
+    "memur-disiplin": 1,
+    "sosyal-guvenlik": 1,
+    "yurutmenin-durdurulmasi": 1,
+    "genel-idare-hukuku": 1
+  },
+  "sonuc_dagilimi": {
+    "Bozma": 1,
+    "Kısmen Onama / Kısmen Bozma": 1
+  },
+  "emsal_seviyesi_dagilimi": {
+    "yuksek": 2
+  }
+}

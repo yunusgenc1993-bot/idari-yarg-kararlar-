@@ -306,6 +306,8 @@ class DanistayYayinlariCollector:
             pdf_url = f"{self.WEB_BASE}/assets/pdf/yayinlar/kararlarBulteni/{dokuman}"
             title = str(item.get("baslik") or f"VDDK Bülten #{item.get('id')}")
             bid = str(item.get("id") or slugify_tr(dokuman))
+            if any(sid.startswith(f"vddk-bulten-{bid}-") for sid in seen):
+                continue
             try:
                 text = await self._get_pdf_text(pdf_url)
             except Exception as exc:
@@ -339,6 +341,9 @@ class DanistayYayinlariCollector:
             if not dokuman:
                 continue
             pdf_url = f"{self.WEB_BASE}/assets/pdf/yayinlar/dergi/{dokuman}"
+            issue_slug = slugify_tr(sayi)
+            if any(sid.startswith(f"dkd-s{issue_slug}-") for sid in seen):
+                continue
             issue_label = f"T.C. Danıştay Kararlar Dergisi Sayı {sayi}"
             try:
                 text = await self._get_pdf_text(pdf_url)

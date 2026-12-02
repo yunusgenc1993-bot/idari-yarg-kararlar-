@@ -7,7 +7,9 @@ from typing import Dict, List, Literal, Optional
 
 from pydantic import BaseModel, Field
 
-SourceType = Literal["bedesten", "danistay", "danistay-yayin", "uyusmazlik", "yerel"]
+SourceType = Literal[
+    "bedesten", "danistay", "danistay-yayin", "emsal-uyap", "uyusmazlik", "yerel"
+]
 PrecedentLevel = Literal["baglayici", "yuksek", "orta", "standart"]
 
 

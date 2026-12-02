@@ -24,6 +24,52 @@ presets:
         chamber: IDDK
         topic_hint: yurutmenin-durdurulmasi
 
+  vergi-kapsamli-tarama:
+    description: "Danıştay 3., 4., 7., 9. Daire ve VDDK için 10 ana vergi uyuşmazlığı konusunda kapsamlı tarama (100 karar)"
+    source: bedesten
+    limit_per_query: 10
+    queries:
+      - phrase: "katma değer vergisi iade indirim"
+        chamber: D3
+        start_date: "2022-01-01"
+        topic_hint: vergi-hukuku
+      - phrase: "defter belge ibraz vergi inceleme"
+        chamber: D3
+        start_date: "2020-01-01"
+        topic_hint: vergi-hukuku
+      - phrase: "gelir vergisi tevkifat stopaj"
+        chamber: D4
+        start_date: "2022-01-01"
+        topic_hint: vergi-hukuku
+      - phrase: "kurumlar vergisi istisna matrah"
+        chamber: D4
+        start_date: "2020-01-01"
+        topic_hint: vergi-hukuku
+      - phrase: "damga vergisi sözleşme harç"
+        chamber: D7
+        start_date: "2022-01-01"
+        topic_hint: vergi-hukuku
+      - phrase: "gümrük vergisi ek tahakkuk"
+        chamber: D7
+        start_date: "2022-01-01"
+        topic_hint: gumruk-hukuku
+      - phrase: "ihtiyati haciz 6183 ödeme emri"
+        chamber: D9
+        start_date: "2021-01-01"
+        topic_hint: vergi-hukuku
+      - phrase: "emlak vergisi harç belediye"
+        chamber: D9
+        start_date: "2021-01-01"
+        topic_hint: vergi-hukuku
+      - phrase: "sahte fatura katma değer vergisi"
+        chamber: VDDK
+        start_date: "2022-01-01"
+        topic_hint: vergi-hukuku
+      - phrase: "düzeltme şikayet vergi hatası zamanaşımı"
+        chamber: VDDK
+        start_date: "2021-01-01"
+        topic_hint: vergi-hukuku
+
   vergi-ve-ibk:
     description: "Danıştay Vergi Daireleri (VDDK, 3., 4., 7., 9. Daire) ve İçtihatları Birleştirme Kurulu (İBK) kararları"
     source: bedesten

@@ -13,7 +13,7 @@
   "karar_tarihi": "2026-06-10",
   "karar_tarihi_tr": "10.06.2026",
   "yil": 2026,
-  "karar_turu": "İptal / Tam Yargı",
+  "karar_turu": "1",
   "sonuc": "Red",
   "konular": [
     "memur-disiplin",
@@ -60,6 +60,6 @@
   },
   "karakter_sayisi": 19069,
   "kelime_sayisi": 2408,
-  "toplanma_tarihi": "2026-12-02T07:52:48.811468+00:00",
-  "arama_sorgusu": "vergi tarhiyat"
+  "toplanma_tarihi": "2026-12-02T10:12:20.264431+00:00",
+  "arama_sorgusu": "sahte fatura katma değer vergisi"
 }

@@ -134,7 +134,56 @@ uv run idari-yargi import-local ./yerel_pdf_klasoru \
   --chamber "Ankara BİM 4. İdari Dava Dairesi"
 ```
 
-### 5. Veri Setlerini Yeniden Derleme ve İstatistikler
+### 5. Hibrit Hukuki Değerlendirme (Yerel Çekirdek + Canlı Resmî Portallar)
+
+Bir hukuki soru veya olayı hem **GitHub çekirdek arşivindeki 95 bağlayıcı İBK + 800+ VDDK + Danıştay Kararlar Dergisi** emsalleri hem de **anlık canlı `mevzuat.adalet.gov.tr` / `emsal.uyap.gov.tr`** sorgusuyla tek komutta değerlendirebilirsiniz:
+
+```bash
+# Yerel İBK + VDDK + Kararlar Dergisi + canlı mevzuat.adalet.gov.tr Danıştay sorgusu
+uv run idari-yargi degerlendir "sahte fatura nedeniyle KDV indiriminin reddi ve 3 kat vergi ziyaı" --out rapor.md
+
+# Sadece yerel çekirdek hafızada sıfır gecikmeyle değerlendirme
+uv run idari-yargi degerlendir "ödeme emri zamanaşımı 6183" --sadece-yerel
+
+# Uyuşmazlık Mahkemesi / emsal.uyap.gov.tr canlı sorgusunu da ekle
+uv run idari-yargi degerlendir "idari para cezası görev uyuşmazlığı" --canli-emsal
+```
+
+---
+
+### 6. Yapay Zeka Asistanları İçin Hibrit MCP Sunucusu (`idari-yargi-mcp`)
+
+Antigravity, Claude Desktop veya diğer MCP istemcilerine bu depoyu bağladığınızda, asistanınızdan *"şu olayı yargı kararlarına göre değerlendir"* dediğinizde otomatik olarak `hibrit_karar_degerlendir`, `yerel_arsiv_ara`, `canli_danistay_ara` ve `canli_emsal_uyap_ara` araçlarını çağırır.
+
+**`mcp_config.json` / `claude_desktop_config.json` Örneği:**
+
+```json
+{
+  "mcpServers": {
+    "idari-yargi": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "C:/Users/yunus.genc/.gemini/antigravity/scratch/idari-yargi-kararlari",
+        "run",
+        "idari-yargi-mcp"
+      ]
+    }
+  }
+}
+```
+
+**Sunulan MCP Araçları:**
+- `hibrit_karar_degerlendir`: Bağlayıcı İBK + VDDK/Dergi çekirdek arşivi + canlı `mevzuat.adalet.gov.tr` & `emsal.uyap.gov.tr` birleşik değerlendirme raporu.
+- `yerel_arsiv_ara`: Yerel 1.400+ kararlık çekirdek arşivde anlık Türkçe BM25 araması.
+- `canli_danistay_ara`: Doğrudan `mevzuat.adalet.gov.tr` (Bedesten, 429.826+ Danıştay kararı) canlı arama.
+- `canli_emsal_uyap_ara`: Doğrudan `emsal.uyap.gov.tr` (Uyuşmazlık / BAM / Yerel Hukuk) canlı arama.
+- `karar_detay_getir`: Bir kararın tam metni, bölümleri, mevzuat atıfları ve emsal vurguları.
+- `arsiv_istatistikleri`: Katalog ve dağılım özeti.
+
+---
+
+### 7. Veri Setlerini Yeniden Derleme ve İstatistikler
 
 ```bash
 uv run idari-yargi export --chunk-size 1200 --chunk-overlap 180

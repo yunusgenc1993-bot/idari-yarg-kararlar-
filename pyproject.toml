@@ -17,6 +17,7 @@ keywords = [
 ]
 dependencies = [
     "beautifulsoup4>=4.12.3",
+    "fastmcp>=2.10.0",
     "httpx>=0.27.2",
     "pydantic>=2.9.0",
     "pypdf>=5.0.0",
@@ -33,6 +34,7 @@ dev = [
 
 [project.scripts]
 idari-yargi = "idari_yargi.cli:app"
+idari-yargi-mcp = "idari_yargi.mcp_server:main"
 
 [build-system]
 requires = ["hatchling>=1.25.0"]

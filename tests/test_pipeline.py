@@ -211,3 +211,59 @@ def test_danistay_yayinlari_parsers_and_spelled_chambers() -> None:
     assert rec.daire_kodu == "D3"
     assert "vergi-hukuku" in rec.konular
 
+
+async def test_local_bm25_search_and_hybrid_evaluator(tmp_path: Path) -> None:
+    from idari_yargi.evaluator import evaluate_legal_issue
+    from idari_yargi.search import LocalDecisionIndex, extract_live_search_phrase
+
+    repo = DecisionRepository(tmp_path / "data")
+    ibk_raw = RawDecisionPayload(
+        kaynak="danistay-yayin",
+        kaynak_belge_id="ibk-001",
+        kaynak_url="https://www.danistay.gov.tr/assets/pdf/upload/ibk.pdf",
+        mahkeme="Danıştay",
+        daire="İçtihatları Birleştirme Kurulu",
+        esas_no="2018/2",
+        karar_no="2019/1",
+        karar_tarihi_raw="20.06.2019",
+        metin=(
+            "İçtihatları Birleştirme Kurulu kararı: Sahte fatura kullanımı nedeniyle "
+            "213 sayılı Vergi Usul Kanunu m. 344 uyarınca kesilen üç kat vergi ziyaı "
+            "cezası ve katma değer vergisi indiriminin reddine ilişkin bağlayıcı içtihat."
+        ),
+    )
+    vddk_raw = RawDecisionPayload(
+        kaynak="danistay-yayin",
+        kaynak_belge_id="vddk-001",
+        mahkeme="Danıştay",
+        daire="Vergi Dava Daireleri Kurulu",
+        esas_no="2025/100",
+        karar_no="2026/55",
+        karar_tarihi_raw="10.02.2026",
+        metin=(
+            "Vergi Dava Daireleri Kurulu kararı: 3065 sayılı Katma Değer Vergisi Kanunu "
+            "uyarınca sahte fatura nedeniyle indirimin reddi ve vergi ziyaı tarhiyatının bozulmasına."
+        ),
+    )
+    repo.save(enrich_decision(ibk_raw))
+    repo.save(enrich_decision(vddk_raw))
+
+    phrase = extract_live_search_phrase("Sahte fatura nedeniyle KDV indiriminin reddi nasıl değerlendirilir?")
+    assert "Sahte" in phrase and "fatura" in phrase
+
+    idx = LocalDecisionIndex.from_repository(repo)
+    hits = idx.search("sahte fatura katma değer vergisi ziyaı", limit=5)
+    assert len(hits) == 2
+    assert hits[0].record.daire_kodu == "IBK"
+
+    report = await evaluate_legal_issue(
+        "sahte fatura nedeniyle katma değer vergisi indirimi ve vergi ziyaı",
+        data_dir=tmp_path / "data",
+        include_live_danistay=False,
+        include_live_emsal=False,
+    )
+    assert len(report.baglayici_ibk_kararlari) == 1
+    assert len(report.yerel_emsal_kararlar) == 1
+    assert "Bağlayıcı İçtihatları Birleştirme Kurulu" in report.markdown_rapor
+
+

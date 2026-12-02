@@ -23,6 +23,7 @@ from .collectors import (
     import_local_decisions,
 )
 from .enrichment import enrich_decision
+from .evaluator import evaluate_legal_issue
 from .exporter import export_all_datasets
 from .storage import DecisionRepository
 
@@ -429,6 +430,45 @@ def stats_cmd(
             f"{rec.emsal.emsal_seviyesi} ({rec.emsal.emsal_skoru})",
         )
     console.print(table)
+
+
+@app.command("degerlendir")
+def degerlendir_cmd(
+    konu: str = typer.Argument(..., help="Değerlendirilecek hukuki olay veya soru"),
+    daire: Optional[str] = typer.Option(
+        None, "--daire", "-c", help="İsteğe bağlı daire kodu (örn. VDDK, D3, D4, D7, D9, IBK)"
+    ),
+    canli_danistay: bool = typer.Option(
+        True, "--canli/--sadece-yerel", help="Canlı mevzuat.adalet.gov.tr Danıştay sorgusu yap"
+    ),
+    canli_emsal: bool = typer.Option(
+        False, "--canli-emsal", help="Canlı emsal.uyap.gov.tr sorgusu da ekle"
+    ),
+    yerel_limit: int = typer.Option(6, "--yerel-limit", min=1, max=20),
+    canli_limit: int = typer.Option(4, "--canli-limit", min=1, max=10),
+    out: Optional[Path] = typer.Option(
+        None, "--out", "-o", help="Markdown değerlendirme raporunu dosyaya kaydet"
+    ),
+    data_dir: Path = typer.Option(Path("data"), "--data-dir", help="Veri klasörü"),
+) -> None:
+    """Hibrit hukuki değerlendirme: yerel çekirdek (İBK/VDDK/Dergi) + canlı resmî portallar."""
+    report = asyncio.run(
+        evaluate_legal_issue(
+            konu,
+            data_dir=data_dir,
+            chambers=[daire] if daire else None,
+            local_limit=yerel_limit,
+            include_live_danistay=canli_danistay,
+            include_live_emsal=canli_emsal,
+            live_limit=canli_limit,
+        )
+    )
+    if out:
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(report.markdown_rapor, encoding="utf-8")
+        console.print(f"[green]✓[/green] Değerlendirme raporu kaydedildi: {out}")
+    else:
+        console.print(report.markdown_rapor)
 
 
 @app.command("chambers")

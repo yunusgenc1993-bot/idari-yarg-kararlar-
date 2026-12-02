@@ -9920,6 +9920,90 @@
     "dosya_yolu": "kararlar/danistay/vddk/2025/E-2025-458_K-2025-1045_vddk-bulten-56-e2025-458-k2025-1.json"
   },
   {
+    "karar_id": "bedesten-danistay-1206587900",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/734",
+    "karar_no": "2026/193",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "zamanaşımı",
+      "düzeltme",
+      "kira",
+      "vergi",
+      "daireleri",
+      "düzeltilmesi",
+      "tarihinde",
+      "isteminin",
+      "tarihte",
+      "iskan"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 54"
+    ],
+    "ozet": "Değerlendirme: Dilekçede ileri sürülen düzeltme nedenlerinin anılan maddede sayılan nedenlere uymadığı anlaşılmıştır. | Sonuç: Açıklanan nedenlerle; Karar düzeltme isteminin REDDİNE, 11/03/2026 tarihinde oyçokluğuyla karar verildi. X - KARŞI OY: Karar düzeltme isteminin, düzeltilmesi istenen Kurul kararının (X) işaretli \"Karşı Oy\"unda",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 88,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)",
+        "Emsal karar değerlendirmesi içeriyor"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1206587900",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-734_K-2026-193_1206587900.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1206586500",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/746",
+    "karar_no": "2026/194",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "zamanaşımı",
+      "düzeltme",
+      "kira",
+      "vergi",
+      "daireleri",
+      "düzeltilmesi",
+      "tarihinde",
+      "isteminin",
+      "tarihte",
+      "iskan"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 54"
+    ],
+    "ozet": "Değerlendirme: Dilekçede ileri sürülen düzeltme nedenlerinin anılan maddede sayılan nedenlere uymadığı anlaşılmıştır. | Sonuç: Açıklanan nedenlerle; Karar düzeltme isteminin REDDİNE, 11/03/2026 tarihinde oyçokluğuyla karar verildi. X - KARŞI OY: Karar düzeltme isteminin, düzeltilmesi istenen Kurul kararının (X) işaretli \"Karşı Oy\"unda",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 88,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)",
+        "Emsal karar değerlendirmesi içeriyor"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1206586500",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-746_K-2026-194_1206586500.json"
+  },
+  {
     "karar_id": "danistay-yayin-danistay-vddk-bulten-10-e2019-705-k2019-725",
     "mahkeme": "Danıştay",
     "daire": "Vergi Dava Daireleri Kurulu",
@@ -35408,6 +35492,969 @@
     },
     "kaynak_url": "https://www.danistay.gov.tr/assets/pdf/yayinlar/kararlarBulteni/2026-10-30-05-44-5845060.pdf",
     "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-1119_K-2026-170_vddk-bulten-60-e2024-1119-k2026-.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1234560300",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2026/90",
+    "karar_no": "2026/185",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi",
+      "sözleşme",
+      "doğal",
+      "daireleri",
+      "bozma",
+      "damga",
+      "numaralı",
+      "belli",
+      "kanunu",
+      "miktarı"
+    ],
+    "mevzuat_atiflari": [
+      "4646 sayılı Doğalgaz Piyasası Kanunu",
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50",
+      "492 sayılı Harçlar Kanunu"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davacının temyiz isteminin REDDİNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3- Davacıdan daha önce yatırılan ... TL",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1234560300",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2026-90_K-2026-185_1234560300.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1233528700",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2026/66",
+    "karar_no": "2026/165",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "gerçek",
+      "hizmet",
+      "kurulunun",
+      "bölge",
+      "dairesinin",
+      "yargılama",
+      "emtia"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50",
+      "492 sayılı Harçlar Kanunu"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davacının temyiz isteminin REDDİNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3- Davacıdan hüküm altına alınan tutar",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1233528700",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2026-66_K-2026-165_1233528700.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1233528600",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2026/5",
+    "karar_no": "2026/158",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "ticaret",
+      "kurulunun",
+      "bölge",
+      "dairesinin",
+      "yargılama",
+      "gerçek",
+      "emtia"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50",
+      "492 sayılı Harçlar Kanunu"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davacının temyiz isteminin REDDİNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3- Davacıdan hüküm altına alınan tutar",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1233528600",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2026-5_K-2026-158_1233528600.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1233528400",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/902",
+    "karar_no": "2026/156",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku",
+      "yurutmenin-durdurulmasi"
+    ],
+    "anahtar_kelimeler": [
+      "yürütmenin durdurulması",
+      "vergi",
+      "emlak",
+      "bozma",
+      "tahakkuk",
+      "daireleri",
+      "kanunu",
+      "kurulunun",
+      "ettirilen",
+      "vergisi"
+    ],
+    "mevzuat_atiflari": [
+      "213 sayılı Vergi Usul Kanunu m. 112",
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin REDDİNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3- Yürütmenin durdurulması istemi hakkı",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1233528400",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-902_K-2026-156_1233528400.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1233528200",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/901",
+    "karar_no": "2026/155",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku",
+      "yurutmenin-durdurulmasi"
+    ],
+    "anahtar_kelimeler": [
+      "yürütmenin durdurulması",
+      "vergi",
+      "emlak",
+      "bozma",
+      "tahakkuk",
+      "daireleri",
+      "kanunu",
+      "kurulunun",
+      "ettirilen",
+      "vergisi"
+    ],
+    "mevzuat_atiflari": [
+      "213 sayılı Vergi Usul Kanunu m. 112",
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin REDDİNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3- Yürütmenin durdurulması istemi hakkı",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1233528200",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-901_K-2026-155_1233528200.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1233528100",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/900",
+    "karar_no": "2026/154",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku",
+      "yurutmenin-durdurulmasi"
+    ],
+    "anahtar_kelimeler": [
+      "yürütmenin durdurulması",
+      "vergi",
+      "emlak",
+      "vergisi",
+      "birim",
+      "bozma",
+      "tahakkuk",
+      "daireleri",
+      "kanunu",
+      "yılına"
+    ],
+    "mevzuat_atiflari": [
+      "213 sayılı Vergi Usul Kanunu m. 112",
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin REDDİNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3- Yürütmenin durdurulması istemi hakkı",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1233528100",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-900_K-2026-154_1233528100.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1233528000",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/889",
+    "karar_no": "2026/137",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "kurulunun",
+      "bölge",
+      "dairesinin",
+      "yargılama",
+      "düzenlenen",
+      "tekniği",
+      "hukuka"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin REDDİNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3- 2577 sayılı İdari Yargılama Usulü Ka",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1233528000",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-889_K-2026-137_1233528000.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1233527900",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/888",
+    "karar_no": "2026/136",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "kurulunun",
+      "bölge",
+      "dairesinin",
+      "yargılama",
+      "vergisi",
+      "düzenlenen",
+      "tekniği"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin REDDİNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3- 2577 sayılı İdari Yargılama Usulü Ka",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1233527900",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-888_K-2026-136_1233527900.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1233527800",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/853",
+    "karar_no": "2026/135",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "katma",
+      "değer",
+      "maddesinin",
+      "numaralı",
+      "vergisi",
+      "sonucu",
+      "kurulunun"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin REDDİNE, 2- ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1233527800",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-853_K-2026-135_1233527800.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1231706700",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/791",
+    "karar_no": "2026/110",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi",
+      "kurumlar",
+      "örtülü",
+      "vergisi",
+      "daireleri",
+      "bozma",
+      "sermaye",
+      "ilişkili",
+      "kabul",
+      "doğrudan"
+    ],
+    "mevzuat_atiflari": [
+      "5520 sayılı Kurumlar Vergisi Kanunu m. 12",
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50",
+      "492 sayılı Harçlar Kanunu"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davacının temyiz isteminin REDDİNE, 2- ... Vergi Mahkemesinin ... tarih ve E:..., K:...sayılı kararının ONANMASINA, 3- Davacıdan 492 sayılı Harçlar Kanunu'nun ilgili hükümleri ve Kanun'",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1231706700",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-791_K-2026-110_1231706700.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1230761000",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/755",
+    "karar_no": "2026/108",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "katma",
+      "değer",
+      "aşan",
+      "daireleri",
+      "bozma",
+      "hüküm",
+      "vergilerin",
+      "kesilen",
+      "tekerrür"
+    ],
+    "mevzuat_atiflari": [
+      "213 sayılı Vergi Usul Kanunu m. 353",
+      "3065 sayılı Katma Değer Vergisi Kanunu m. 34",
+      "213 sayılı Vergi Usul Kanunu m. 339",
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin REDDİNE, 2- ... Vergi Mahkemesinin ... tarih ve E:..., K:...sayılı kararının aleyhe olan hüküm fıkrasının ONANMASINA, 2577 sayılı Kanun'un (Geçici 8. maddesi",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1230761000",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-755_K-2026-108_1230761000.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1223565500",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/852",
+    "karar_no": "2026/134",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "katma",
+      "değer",
+      "maddesinin",
+      "numaralı",
+      "vergisi",
+      "sonucu",
+      "kurulunun"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1-Davalının temyiz isteminin REDDİNE, 2-.... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1223565500",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-852_K-2026-134_1223565500.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1223558700",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/832",
+    "karar_no": "2026/183",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "yargılama",
+      "anonim",
+      "kurulunun",
+      "bölge",
+      "dairesinin",
+      "düzenlenen",
+      "edildiği"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1-Davalının temyiz isteminin REDDİNE, 2-... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3-2577 sayılı İdari Yargılama Usulü Kanu",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1223558700",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-832_K-2026-183_1223558700.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1223558600",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/831",
+    "karar_no": "2026/182",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "isabet",
+      "anonim",
+      "kurulunun",
+      "bölge",
+      "dairesinin",
+      "yargılama",
+      "düzenlenen"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1-Davalının temyiz isteminin REDDİNE, 2-... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:...sayılı kararının ONANMASINA, 3-2577 sayılı İdari Yargılama Usulü Kanun",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1223558600",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-831_K-2026-182_1223558600.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1223558200",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/830",
+    "karar_no": "2026/181",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "anonim",
+      "kurulunun",
+      "bölge",
+      "dairesinin",
+      "yargılama",
+      "düzenlenen",
+      "katma"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1-Davalının temyiz isteminin REDDİNE, 2-... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3-2577 sayılı İdari Yargılama Usulü Kanu",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1223558200",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-830_K-2026-181_1223558200.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1223558100",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/829",
+    "karar_no": "2026/180",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "anonim",
+      "kurulunun",
+      "bölge",
+      "dairesinin",
+      "yargılama",
+      "düzenlenen",
+      "edildiği"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1-Davalının temyiz isteminin REDDİNE, 2-... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3-2577 sayılı İdari Yargılama Usulü Kanu",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1223558100",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-829_K-2026-180_1223558100.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1223558000",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/828",
+    "karar_no": "2026/179",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "daireleri",
+      "bozma",
+      "yargılama",
+      "anonim",
+      "kurulunun",
+      "bölge",
+      "dairesinin",
+      "düzenlenen",
+      "yılının"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1-Davalının temyiz isteminin REDDİNE, 2-... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3-2577 sayılı İdari Yargılama Usulü Kanu",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1223558000",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-828_K-2026-179_1223558000.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1223557900",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/813",
+    "karar_no": "2026/227",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku",
+      "yurutmenin-durdurulmasi"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "yürütmenin durdurulması",
+      "zamanaşımı",
+      "daireleri",
+      "bozma",
+      "kurulunun",
+      "bölge",
+      "dairesinin",
+      "yargılama",
+      "faturaların"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50",
+      "492 sayılı Harçlar Kanunu"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1-Davacının temyiz isteminin REDDİNE, 2-... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3-Davacıdan hüküm altına alınan tutar üz",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1223557900",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-813_K-2026-227_1223557900.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1223557700",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/772",
+    "karar_no": "2026/109",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku",
+      "idari-para-cezasi"
+    ],
+    "anahtar_kelimeler": [
+      "idari para cezası",
+      "ödeme emri",
+      "vergi",
+      "dönemine",
+      "numaralı",
+      "kasım",
+      "daireleri",
+      "bozma",
+      "hüküm",
+      "ortak"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1-Davalının temyiz isteminin REDDİNE, 2-... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ... tarih ve ... ve ... takip numaralı ödeme emirler",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1223557700",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-772_K-2026-109_1223557700.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1223557500",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2024/1011",
+    "karar_no": "2026/147",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "idari işlem",
+      "hüküm",
+      "katma",
+      "değer",
+      "bölge",
+      "dair",
+      "takdir",
+      "istinaf",
+      "isteminin"
+    ],
+    "mevzuat_atiflari": [
+      "3065 sayılı Katma Değer Vergisi Kanunu",
+      "213 sayılı Vergi Usul Kanunu m. 134",
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: Bölge İdare Mahkemesi kararının, Vergi Mahkemesi kararının, dava konusu vergi ve cezaların ... | Sonuç: Açıklanan nedenlerle; 1-Davalının temyiz isteminin İNCELENMEKSİZİN REDDİNE, 2-2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de Vergi Dava Daires",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1223557500",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-1011_K-2026-147_1223557500.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1206590600",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2026/30",
+    "karar_no": "2026/230",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "düzeltme",
+      "vergi",
+      "daireleri",
+      "düzeltilmesi",
+      "kurul",
+      "gerektiği",
+      "ileri",
+      "isteminin",
+      "vekili",
+      "tetkik"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 54"
+    ],
+    "ozet": "Değerlendirme: Dilekçede ileri sürülen düzeltme nedenlerinin anılan maddede sayılan nedenlere uymadığı anlaşılmıştır. | Sonuç: Açıklanan nedenlerle; Karar düzeltme isteminin REDDİNE, 11/03/2026 tarihinde oyçokluğuyla karar verildi. X - KARŞI OY: Karar düzeltme isteminin, düzeltilmesi istenen Kurul kararının (X) işaretli \"Karşı Oy\"unda",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1206590600",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2026-30_K-2026-230_1206590600.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1206589500",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2025/789",
+    "karar_no": "2026/229",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "düzeltme",
+      "vergi",
+      "daireleri",
+      "düzeltilmesi",
+      "kurul",
+      "gerektiği",
+      "ileri",
+      "isteminin",
+      "vekili",
+      "tetkik"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 54"
+    ],
+    "ozet": "Değerlendirme: Dilekçede ileri sürülen düzeltme nedenlerinin anılan maddede sayılan nedenlere uymadığı anlaşılmıştır. | Sonuç: Açıklanan nedenlerle; Karar düzeltme isteminin REDDİNE, 11/03/2026 tarihinde oyçokluğuyla karar verildi. X - KARŞI OY: Karar düzeltme isteminin, düzeltilmesi istenen Kurul kararının (X) işaretli \"Karşı Oy\"unda",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1206589500",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-789_K-2026-229_1206589500.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1206589100",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-03-11",
+    "esas_no": "2026/26",
+    "karar_no": "2026/195",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "düzeltme",
+      "vergi",
+      "daireleri",
+      "düzeltilmesi",
+      "gerektiği",
+      "isteminin",
+      "kurul",
+      "ileri",
+      "vekili",
+      "kabulü"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 54"
+    ],
+    "ozet": "Değerlendirme: Dilekçede ileri sürülen düzeltme nedenlerinin anılan maddede sayılan nedenlere uymadığı anlaşılmıştır. | Sonuç: Açıklanan nedenlerle; Karar düzeltme isteminin REDDİNE, 11/03/2026 tarihinde oyçokluğuyla karar verildi. X - KARŞI OY: Karar düzeltme isteminin, düzeltilmesi istenen Kurul kararının (X) işaretli \"Karşı Oy\"unda",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1206589100",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2026-26_K-2026-195_1206589100.json"
   },
   {
     "karar_id": "bedesten-danistay-1206585900",

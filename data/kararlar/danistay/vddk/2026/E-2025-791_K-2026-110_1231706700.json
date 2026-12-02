@@ -1,0 +1,60 @@
+{
+  "karar_id": "bedesten-danistay-1231706700",
+  "kaynak": "bedesten",
+  "kaynak_belge_id": "1231706700",
+  "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1231706700",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2025/791",
+  "karar_no": "2026/110",
+  "karar_tarihi": "2026-03-11",
+  "karar_tarihi_tr": "11.03.2026",
+  "yil": 2026,
+  "karar_turu": "Temyiz",
+  "sonuc": "Onama",
+  "konular": [
+    "vergi-hukuku"
+  ],
+  "anahtar_kelimeler": [
+    "vergi",
+    "kurumlar",
+    "örtülü",
+    "vergisi",
+    "daireleri",
+    "bozma",
+    "sermaye",
+    "ilişkili",
+    "kabul",
+    "doğrudan"
+  ],
+  "mevzuat_atiflari": [
+    "5520 sayılı Kurumlar Vergisi Kanunu m. 12",
+    "2577 sayılı İdari Yargılama Usulü Kanunu m. 50",
+    "492 sayılı Harçlar Kanunu"
+  ],
+  "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davacının temyiz isteminin REDDİNE, 2- ... Vergi Mahkemesinin ... tarih ve E:..., K:...sayılı kararının ONANMASINA, 3- Davacıdan 492 sayılı Harçlar Kanunu'nun ilgili hükümleri ve Kanun'",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 82,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)"
+    ]
+  },
+  "metin": "DANIŞTAY VERGİ DAVA DAİRELERİ KURULU 2025/791 E. , 2026/110 K.\n\n\"İçtihat Metni\" T.C.\nD A N I Ş T A Y\nVERGİ DAVA DAİRELERİ KURULU\nEsas No : 2025/791\nKarar No : 2026/110\n\nTEMYİZ EDEN (DAVACI) : İflas Nedeniyle Tasfiye Halinde ...\nUluslararası Fuarcılık ve Ticaret Anonim Şirketi\nVEKİLİ : Av. ...\n\nKARŞI TARAF (DAVALI) : ... Defterdarlığı - ...\n(... Kurumlar Vergi Dairesi Müdürlüğü)\nVEKİLİ : Av. ...\n\nİSTEMİN KONUSU : Danıştay Vergi Dava Daireleri Kurulunun 19/03/2025 tarih ve E:2024/757, K:2025/115 sayılı bozma kararı üzerine verilen ...Vergi Mahkemesinin ... tarih ve E:..., K:...sayılı kararının temyizen incelenerek bozulması istenmektedir.\n\nYARGILAMA SÜRECİ :\nDava konusu istem: Davacı tarafından, doğrudan ortağı olduğu veya ortağı olmayıp ilişkili olduğu şirketlere verilen borcun örtülü sermaye olarak kabul edilmesi nedeniyle borç üzerinden hesaplanan faizin bu şirketler tarafından kanunen kabul edilmeyen gider olarak dikkate alınmasına rağmen zarar edilmiş olması sebebiyle kurumlar vergisi ödenmediğinden örtülü sermayeye ilişkin faiz gelirinin (2.172.142,51 TL) iştirak kazancı istisnası kapsamında kâr payı olarak kabul edilmesi gerektiği ihtirazi kaydıyla verilen 2012 yılına ilişkin kurumlar vergisi beyannamesi üzerine ihtirazi kaydın kabul edilmemesi suretiyle tahakkuk ettirilen verginin kaldırılması ve kurumlar vergisi beyannamesinde mahsup edilecek önceki yıl zararının 10.682.149,02 TL olarak düzeltilmesi istemiyle dava açılmıştır.\nDanıştay Vergi Dava Daireleri Kurulunun bozma kararı üzerine verilen ...Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararı:\nGelinen aşamada, uyuşmazlık, dava konusu verginin, transfer fiyatlandırması kapsamında ilişkili kişi olarak beyan edilen ve doğrudan iştirak olunan şirketlerden elde edilen faiz gelirinden kaynaklanan kısmıyla sınırlı kalmıştır.\nBir kurumda örtülü sermaye şartlarını taşıması sebebiyle indirimi reddedilen borçlar için nakden veya hesaben ödenen faizlerin, elde eden yönünden kâr payı olarak yeniden tasnif edilmesi ve buna göre gerekli düzeltmelerin yapılmasının amacı mükerrer vergilendirmeyi önlemektir. Bu nedenle 5520 sayılı Kurumlar Vergisi Kanunu'nun 12. maddesinin (7) numaralı fıkrası, düzeltmenin yapılabilmesi için örtülü sermaye kullanan kurum adına tarh edilen vergilerin kesinleşmiş ve ödenmiş olması şartını aramıştır. Dolayısıyla örtülü sermaye kapsamındaki finansmanı kullandıran kurum nezdinde yapılacak düzeltmede dikkate alınacak tutar, örtülü sermaye kullandırılan ilişkili şirket kazancı üzerinden hesaplanarak kesinleşen ve ödenen vergi tutarı olacaktır.\nOlayda örtülü sermaye kullanan şirketlerin uyuşmazlık konusu dönemde zarar beyan etmiş olması nedeniyle söz konusu şirketler adına kesinleşen ve ödenen herhangi bir vergi tutarı bulunmadığından, bu dönemde kurumlar vergisi beyannamesinde düzeltme yapılmasının yasal olarak mümkün olmadığı, tüm bu hususlar dikkate alındığında, davacı tarafından ihtirazi kayıtla verilen kurumlar vergisi beyannamesi üzerine tahakkuk eden verginin, transfer fiyatlandırması kapsamında ilişkili kişi olarak beyan edilen ve doğrudan iştirak olunan şirketlerden elde edilen faiz gelirinden kaynaklanan kısmında hukuka aykırılık bulunmadığı sonucuna varılmıştır.\nVergi Mahkemesi bu gerekçeyle dava konusu verginin anılan kısmı yönünden davayı reddetmiştir.\n\nTEMYİZ EDENİN İDDİALARI: Kurumlar vergisi beyannamesinde transfer fiyatlandırması kapsamında ilişkili kişi olarak beyan edilen ve doğrudan iştirak olunan şirketlerden elde edilen faiz gelirinin kâr payı olarak kabul edilmemesinin mükerrer vergilendirmeye yol açacağı belirtilerek kararın bozulması gerektiği ileri sürülmektedir.\n\nKARŞI TARAFIN SAVUNMASI: Cevap verilmemiştir.\n\nDANIŞTAY TETKİK HÂKİMİ ...'İN DÜŞÜNCESİ: Kurulun bozma kararı üzerine verilen karara yöneltilen temyiz isteminin reddi gerektiği düşünülmektedir.\n\nTÜRK MİLLETİ ADINA\nKarar veren Danıştay Vergi Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:\n\nHUKUKİ DEĞERLENDİRME :\n2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir.\nTemyize konu karar, Kurulun bozma kararındaki esaslara uygun olup temyiz dilekçesinde ileri sürülen iddialar, kararın bozulmasını gerektirecek nitelikte görülmemiştir.\n\nKARAR SONUCU :\nAçıklanan nedenlerle;\n1- Davacının temyiz isteminin REDDİNE,\n2- ... Vergi Mahkemesinin ... tarih ve E:..., K:...sayılı kararının ONANMASINA,\n3- Davacıdan 492 sayılı Harçlar Kanunu'nun ilgili hükümleri ve Kanun'a ek (3) sayılı Tarife uyarınca maktu harç alınmasına,\n2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin (1) numaralı fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren on beş gün içinde karar düzeltme yolu açık olmak üzere, 11/03/2026 tarihinde oybirliğiyle karar verildi.",
+  "bolumler": {
+    "baslik": "DANIŞTAY VERGİ DAVA DAİRELERİ KURULU 2025/791 E. , 2026/110 K.\n\n\"İçtihat Metni\" T.C.\nD A N I Ş T A Y\nVERGİ DAVA DAİRELERİ KURULU\nEsas No : 2025/791\nKarar No : 2026/110\n\nTEMYİZ EDEN (DAVACI) : İflas Nedeniyle Tasfiye Halinde ...\nUluslararası Fuarcılık ve Ticaret Anonim Şirketi\nVEKİLİ : Av. ...\n\nKARŞI TARAF (DAVALI) : ... Defterdarlığı - ...\n(... Kurumlar Vergi Dairesi Müdürlüğü)\nVEKİLİ : Av. ...\n\nİSTEMİN KONUSU : Danıştay Vergi Dava Daireleri Kurulunun 19/03/2025 tarih ve E:2024/757, K:2025/115 sayılı bozma kararı üzerine verilen ...Vergi Mahkemesinin ... tarih ve E:..., K:...sayılı kararının temyizen incelenerek bozulması istenmektedir.",
+    "yargilama_sureci": "Dava konusu istem: Davacı tarafından, doğrudan ortağı olduğu veya ortağı olmayıp ilişkili olduğu şirketlere verilen borcun örtülü sermaye olarak kabul edilmesi nedeniyle borç üzerinden hesaplanan faizin bu şirketler tarafından kanunen kabul edilmeyen gider olarak dikkate alınmasına rağmen zarar edilmiş olması sebebiyle kurumlar vergisi ödenmediğinden örtülü sermayeye ilişkin faiz gelirinin (2.172.142,51 TL) iştirak kazancı istisnası kapsamında kâr payı olarak kabul edilmesi gerektiği ihtirazi kaydıyla verilen 2012 yılına ilişkin kurumlar vergisi beyannamesi üzerine ihtirazi kaydın kabul edilmemesi suretiyle tahakkuk ettirilen verginin kaldırılması ve kurumlar vergisi beyannamesinde mahsup edilecek önceki yıl zararının 10.682.149,02 TL olarak düzeltilmesi istemiyle dava açılmıştır.\nDanıştay Vergi Dava Daireleri Kurulunun bozma kararı üzerine verilen ...Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararı:\nGelinen aşamada, uyuşmazlık, dava konusu verginin, transfer fiyatlandırması kapsamında ilişkili kişi olarak beyan edilen ve doğrudan iştirak olunan şirketlerden elde edilen faiz gelirinden kaynaklanan kısmıyla sınırlı kalmıştır.\nBir kurumda örtülü sermaye şartlarını taşıması sebebiyle indirimi reddedilen borçlar için nakden veya hesaben ödenen faizlerin, elde eden yönünden kâr payı olarak yeniden tasnif edilmesi ve buna göre gerekli düzeltmelerin yapılmasının amacı mükerrer vergilendirmeyi önlemektir. Bu nedenle 5520 sayılı Kurumlar Vergisi Kanunu'nun 12. maddesinin (7) numaralı fıkrası, düzeltmenin yapılabilmesi için örtülü sermaye kullanan kurum adına tarh edilen vergilerin kesinleşmiş ve ödenmiş olması şartını aramıştır. Dolayısıyla örtülü sermaye kapsamındaki finansmanı kullandıran kurum nezdinde yapılacak düzeltmede dikkate alınacak tutar, örtülü sermaye kullandırılan ilişkili şirket kazancı üzerinden hesaplanarak kesinleşen ve ödenen vergi tutarı olacaktır.\nOlayda örtülü sermaye kullanan şirketlerin uyuşmazlık konusu dönemde zarar beyan etmiş olması nedeniyle söz konusu şirketler adına kesinleşen ve ödenen herhangi bir vergi tutarı bulunmadığından, bu dönemde kurumlar vergisi beyannamesinde düzeltme yapılmasının yasal olarak mümkün olmadığı, tüm bu hususlar dikkate alındığında, davacı tarafından ihtirazi kayıtla verilen kurumlar vergisi beyannamesi üzerine tahakkuk eden verginin, transfer fiyatlandırması kapsamında ilişkili kişi olarak beyan edilen ve doğrudan iştirak olunan şirketlerden elde edilen faiz gelirinden kaynaklanan kısmında hukuka aykırılık bulunmadığı sonucuna varılmıştır.\nVergi Mahkemesi bu gerekçeyle dava konusu verginin anılan kısmı yönünden davayı reddetmiştir.\n\nTEMYİZ EDENİN İDDİALARI: Kurumlar vergisi beyannamesinde transfer fiyatlandırması kapsamında ilişkili kişi olarak beyan edilen ve doğrudan iştirak olunan şirketlerden elde edilen faiz gelirinin kâr payı olarak kabul edilmemesinin mükerrer vergilendirmeye yol açacağı belirtilerek kararın bozulması gerektiği ileri sürülmektedir.\n\nKARŞI TARAFIN SAVUNMASI: Cevap verilmemiştir.",
+    "tetkik_hakimi": "TÜRK MİLLETİ ADINA\nKarar veren Danıştay Vergi Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:",
+    "hukuki_degerlendirme": "2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir.\nTemyize konu karar, Kurulun bozma kararındaki esaslara uygun olup temyiz dilekçesinde ileri sürülen iddialar, kararın bozulmasını gerektirecek nitelikte görülmemiştir.",
+    "karar_sonucu": "Açıklanan nedenlerle;\n1- Davacının temyiz isteminin REDDİNE,\n2- ... Vergi Mahkemesinin ... tarih ve E:..., K:...sayılı kararının ONANMASINA,\n3- Davacıdan 492 sayılı Harçlar Kanunu'nun ilgili hükümleri ve Kanun'a ek (3) sayılı Tarife uyarınca maktu harç alınmasına,\n2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin (1) numaralı fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren on beş gün içinde karar düzeltme yolu açık olmak üzere, 11/03/2026 tarihinde oybirliğiyle karar verildi."
+  },
+  "karakter_sayisi": 5020,
+  "kelime_sayisi": 635,
+  "toplanma_tarihi": "2026-12-02T18:06:57.849205+00:00",
+  "arama_sorgusu": "katma değer vergisi"
+}

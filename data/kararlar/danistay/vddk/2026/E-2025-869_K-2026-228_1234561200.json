@@ -1,0 +1,58 @@
+{
+  "karar_id": "bedesten-danistay-1234561200",
+  "kaynak": "bedesten",
+  "kaynak_belge_id": "1234561200",
+  "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1234561200",
+  "mahkeme": "Danıştay",
+  "mahkeme_slug": "danistay",
+  "daire": "Vergi Dava Daireleri Kurulu",
+  "daire_kodu": "VDDK",
+  "daire_slug": "vddk",
+  "esas_no": "2025/869",
+  "karar_no": "2026/228",
+  "karar_tarihi": "2026-03-11",
+  "karar_tarihi_tr": "11.03.2026",
+  "yil": 2026,
+  "karar_turu": "Temyiz",
+  "sonuc": "Onama",
+  "konular": [
+    "vergi-hukuku"
+  ],
+  "anahtar_kelimeler": [
+    "vergi ziyaı",
+    "daireleri",
+    "bozma",
+    "satın",
+    "amortisman",
+    "hukuka",
+    "kurulunun",
+    "bölge",
+    "dairesinin",
+    "yargılama"
+  ],
+  "mevzuat_atiflari": [
+    "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+  ],
+  "ozet": "Değerlendirme: 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin REDDİNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, 3- 2577 sayılı İdari Yargılama Usulü Ka",
+  "emsal": {
+    "emsal_mi": true,
+    "emsal_seviyesi": "yuksek",
+    "emsal_skoru": 82,
+    "emsal_vurgulari": [],
+    "nedenler": [
+      "Danıştay üst kurul kararı (VDDK)"
+    ]
+  },
+  "metin": "DANIŞTAY VERGİ DAVA DAİRELERİ KURULU 2025/869 E. , 2026/228 K.\n\n\"İçtihat Metni\" T.C.\nD A N I Ş T A Y\nVERGİ DAVA DAİRELERİ KURULU\nEsas No : 2025/869\nKarar No : 2026/228\n\nTEMYİZ EDEN (DAVALI) : ... Defterdarlığı - ...\n(... Vergi Dairesi Müdürlüğü)\nVEKİLİ : Av. ...\n\nKARŞI TARAF (DAVACI) : ...\nVEKİLİ : Av. ...\n\nİSTEMİN KONUSU : Danıştay Vergi Dava Daireleri Kurulunun 18/06/2025 tarih ve E:2023/995, K:2025/445 sayılı bozma kararı üzerine verilen ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenmektedir.\n\nYARGILAMA SÜRECİ :\nDava konusu istem: Davacı adına, hakkında düzenlenen vergi inceleme raporu uyarınca 2016 yılında satın aldığı on bir adet gayrimenkul için ödediği kredi faizlerini ve mesleki faaliyetiyle ilgili olmayan bazı şahsi harcamalarını gider olarak kaydettiği, ayrıca bu gayrimenkuller için ve diğer bazı iktisadi kıymetler için hesaplanan amortisman giderlerinin hukuka aykırı olduğundan bahisle resen tarh edilen 2016 yılı gelir vergisi ile verginin bir katı tutarında kesilen vergi ziyaı cezasının kaldırılması istemiyle dava açılmıştır.\nDanıştay Vergi Dava Daireleri Kurulunun bozma kararı üzerine verilen ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararı:\nUyuşmazlığın diğer kısımları yargılamanın önceki aşamasında kesinleştiğinden gelinen aşamada uyuşmazlık, dava konusu cezalı tarhiyatın davacı tarafından \"...\" isimli konut projesinden 29/04/2016 tarihinde satın aldığı on bir adet gayrimenkul nedeniyle toplam 68.643,96 TL tutarında amortisman ayrılması ve bu tutarın 2016 yılı içerisinde gider olarak dikkate alınmasından kaynaklanan kısmına ilişkindir.\nDavacının anılan taşınmazları 2016 yılında satın alarak aktif hesaplarına kaydettiği ve taşınmazların mülkiyetinin devrinin de aynı yıl yapıldığı hususlarında bir ihtilaf bulunmadığı dikkate alındığında, aynı yıl içinde söz konusu gayrimenkuller için amortisman ayırmasında hukuka aykırılık bulunmamaktadır.\nBu nedenle, dava konusu vergi ziyaı cezalı tarhiyatın 2016 yılında satın alınan on bir adet gayrimenkul için ayrılan amortisman giderinden kaynaklanan kısmında hukuka uygunluk bulunmamaktadır.\nVergi Dava Dairesi bu gerekçeyle davayı kabul etmiştir.\n\nTEMYİZ EDENİN İDDİALARI: Kararın hukuka aykırı olduğu belirtilerek bozulması gerektiği ileri sürülmektedir.\n\nKARŞI TARAFIN SAVUNMASI: Cevap verilmemiştir.\n\nDANIŞTAY TETKİK HÂKİMİ ...'IN DÜŞÜNCESİ: Temyiz dilekçesinde ileri sürülen iddialar bozma kararı uyarınca verilen kararın bozulmasını sağlayacak durumda görülmediğinden istemin reddi gerektiği düşünülmektedir.\n\nTÜRK MİLLETİ ADINA\nKarar veren Danıştay Vergi Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:\n\nHUKUKİ DEĞERLENDİRME :\n2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir.\nTemyize konu karar Kurulun bozma kararındaki esaslara uygun olup temyiz dilekçesinde ileri sürülen iddialar, kararın bozulmasını gerektirecek nitelikte görülmemiştir.\n\nKARAR SONUCU :\nAçıklanan nedenlerle;\n1- Davalının temyiz isteminin REDDİNE,\n2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA,\n3- 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de Vergi Dava Dairesine gönderilmesini teminen dosyanın Vergi Mahkemesine gönderilmesine,\n11/03/2026 tarihinde oybirliğiyle kesin olarak karar verildi.",
+  "bolumler": {
+    "baslik": "DANIŞTAY VERGİ DAVA DAİRELERİ KURULU 2025/869 E. , 2026/228 K.\n\n\"İçtihat Metni\" T.C.\nD A N I Ş T A Y\nVERGİ DAVA DAİRELERİ KURULU\nEsas No : 2025/869\nKarar No : 2026/228\n\nTEMYİZ EDEN (DAVALI) : ... Defterdarlığı - ...\n(... Vergi Dairesi Müdürlüğü)\nVEKİLİ : Av. ...\n\nKARŞI TARAF (DAVACI) : ...\nVEKİLİ : Av. ...\n\nİSTEMİN KONUSU : Danıştay Vergi Dava Daireleri Kurulunun 18/06/2025 tarih ve E:2023/995, K:2025/445 sayılı bozma kararı üzerine verilen ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenmektedir.",
+    "yargilama_sureci": "Dava konusu istem: Davacı adına, hakkında düzenlenen vergi inceleme raporu uyarınca 2016 yılında satın aldığı on bir adet gayrimenkul için ödediği kredi faizlerini ve mesleki faaliyetiyle ilgili olmayan bazı şahsi harcamalarını gider olarak kaydettiği, ayrıca bu gayrimenkuller için ve diğer bazı iktisadi kıymetler için hesaplanan amortisman giderlerinin hukuka aykırı olduğundan bahisle resen tarh edilen 2016 yılı gelir vergisi ile verginin bir katı tutarında kesilen vergi ziyaı cezasının kaldırılması istemiyle dava açılmıştır.\nDanıştay Vergi Dava Daireleri Kurulunun bozma kararı üzerine verilen ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararı:\nUyuşmazlığın diğer kısımları yargılamanın önceki aşamasında kesinleştiğinden gelinen aşamada uyuşmazlık, dava konusu cezalı tarhiyatın davacı tarafından \"...\" isimli konut projesinden 29/04/2016 tarihinde satın aldığı on bir adet gayrimenkul nedeniyle toplam 68.643,96 TL tutarında amortisman ayrılması ve bu tutarın 2016 yılı içerisinde gider olarak dikkate alınmasından kaynaklanan kısmına ilişkindir.\nDavacının anılan taşınmazları 2016 yılında satın alarak aktif hesaplarına kaydettiği ve taşınmazların mülkiyetinin devrinin de aynı yıl yapıldığı hususlarında bir ihtilaf bulunmadığı dikkate alındığında, aynı yıl içinde söz konusu gayrimenkuller için amortisman ayırmasında hukuka aykırılık bulunmamaktadır.\nBu nedenle, dava konusu vergi ziyaı cezalı tarhiyatın 2016 yılında satın alınan on bir adet gayrimenkul için ayrılan amortisman giderinden kaynaklanan kısmında hukuka uygunluk bulunmamaktadır.\nVergi Dava Dairesi bu gerekçeyle davayı kabul etmiştir.\n\nTEMYİZ EDENİN İDDİALARI: Kararın hukuka aykırı olduğu belirtilerek bozulması gerektiği ileri sürülmektedir.\n\nKARŞI TARAFIN SAVUNMASI: Cevap verilmemiştir.",
+    "tetkik_hakimi": "TÜRK MİLLETİ ADINA\nKarar veren Danıştay Vergi Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:",
+    "hukuki_degerlendirme": "2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesinin (4) numaralı fıkrası uyarınca Danıştay Vergi Dava Daireleri Kurulunun bozma kararına uyularak verilen kararlara ilişkin temyiz incelemesinin, bozma kararına uygunlukla sınırlı olarak yapılması gerekmektedir.\nTemyize konu karar Kurulun bozma kararındaki esaslara uygun olup temyiz dilekçesinde ileri sürülen iddialar, kararın bozulmasını gerektirecek nitelikte görülmemiştir.",
+    "karar_sonucu": "Açıklanan nedenlerle;\n1- Davalının temyiz isteminin REDDİNE,\n2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA,\n3- 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, kararın taraflara tebliğini ve bir örneğinin de Vergi Dava Dairesine gönderilmesini teminen dosyanın Vergi Mahkemesine gönderilmesine,\n11/03/2026 tarihinde oybirliğiyle kesin olarak karar verildi."
+  },
+  "karakter_sayisi": 3717,
+  "kelime_sayisi": 485,
+  "toplanma_tarihi": "2026-12-03T18:09:49.318494+00:00",
+  "arama_sorgusu": "vergi"
+}

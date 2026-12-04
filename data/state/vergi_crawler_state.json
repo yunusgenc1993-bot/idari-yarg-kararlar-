@@ -1,22 +1,22 @@
 {
-  "stream_index": 11,
+  "stream_index": 14,
   "pages": {
-    "VDDK::vergi": 5,
-    "D3::vergi": 5,
-    "D4::vergi": 5,
-    "D7::vergi": 5,
-    "D9::vergi": 5,
-    "VDDK::katma değer vergisi": 5,
-    "D3::katma değer vergisi": 5,
-    "D4::gelir vergisi": 5,
-    "D7::özel tüketim vergisi": 5,
-    "D9::ödeme emri": 5,
-    "VDDK::vergi ziyaı": 5,
-    "D3::sahte fatura": 3,
-    "D4::kurumlar vergisi": 3,
-    "D7::gümrük": 3,
-    "D9::zamanaşımı": 3
+    "VDDK::vergi": 7,
+    "D3::vergi": 7,
+    "D4::vergi": 7,
+    "D7::vergi": 7,
+    "D9::vergi": 7,
+    "VDDK::katma değer vergisi": 7,
+    "D3::katma değer vergisi": 7,
+    "D4::gelir vergisi": 7,
+    "D7::özel tüketim vergisi": 7,
+    "D9::ödeme emri": 7,
+    "VDDK::vergi ziyaı": 7,
+    "D3::sahte fatura": 7,
+    "D4::kurumlar vergisi": 7,
+    "D7::gümrük": 6,
+    "D9::zamanaşımı": 5
   },
-  "total_collected": 253,
-  "last_run": "2026-12-03T18:26:19.829598+00:00"
+  "total_collected": 472,
+  "last_run": "2026-12-04T19:28:12.592945+00:00"
 }

@@ -1,9 +1,9 @@
 {
-  "guncelleme_tarihi": "2026-12-04T19:28:29.582234+00:00",
-  "toplam_karar": 1878,
-  "toplam_rag_chunk": 24912,
-  "toplam_emsal_karar": 1012,
-  "toplam_kelime": 2522910,
+  "guncelleme_tarihi": "2026-12-05T20:22:20.919616+00:00",
+  "toplam_karar": 2099,
+  "toplam_rag_chunk": 30148,
+  "toplam_emsal_karar": 1046,
+  "toplam_kelime": 3067225,
   "export_dosyalari": {
     "kararlar_jsonl": [
       "kararlar_part_001.jsonl",
@@ -17,14 +17,14 @@
     "emsal_kararlar_json": "emsal_kararlar.json"
   },
   "mahkeme_dagilimi": {
-    "Danıştay": 1878
+    "Danıştay": 2099
   },
   "daire_dagilimi": {
-    "Danıştay / Vergi Dava Daireleri Kurulu": 879,
-    "Danıştay / 4. Daire": 236,
-    "Danıştay / 9. Daire": 235,
-    "Danıştay / 3. Daire": 219,
-    "Danıştay / 7. Daire": 193,
+    "Danıştay / Vergi Dava Daireleri Kurulu": 909,
+    "Danıştay / 9. Daire": 302,
+    "Danıştay / 4. Daire": 298,
+    "Danıştay / 3. Daire": 259,
+    "Danıştay / 7. Daire": 215,
     "Danıştay / İçtihatları Birleştirme Kurulu": 95,
     "Danıştay / İDARİ DAVA DAİRELERİ KURULU": 16,
     "Danıştay / İdare Dava Daireleri Kurulu": 2,
@@ -34,8 +34,8 @@
   },
   "yil_dagilimi": {
     "Bilinmeyen": 41,
-    "2026": 412,
-    "2025": 477,
+    "2026": 459,
+    "2025": 651,
     "2024": 303,
     "2023": 93,
     "2022": 99,
@@ -86,18 +86,18 @@
     "1955": 1
   },
   "konu_dagilimi": {
-    "vergi-hukuku": 1742,
-    "yurutmenin-durdurulmasi": 123,
-    "imar-hukuku": 110,
-    "cevre-enerji": 104,
+    "vergi-hukuku": 1963,
+    "imar-hukuku": 160,
+    "cevre-enerji": 144,
+    "yurutmenin-durdurulmasi": 135,
+    "belediye-yerel-yonetim": 105,
+    "idari-para-cezasi": 101,
     "ictihat-birlestirme": 93,
-    "belediye-yerel-yonetim": 87,
-    "tam-yargi-tazminat": 83,
-    "idari-para-cezasi": 73,
-    "memur-disiplin": 69,
-    "sosyal-guvenlik": 68,
-    "yuksekogretim": 55,
-    "kamu-ihale": 49,
+    "tam-yargi-tazminat": 90,
+    "memur-disiplin": 79,
+    "sosyal-guvenlik": 73,
+    "yuksekogretim": 57,
+    "kamu-ihale": 52,
     "saglik-hukuku": 25,
     "kamulastirma": 23,
     "gumruk-hukuku": 5,
@@ -107,21 +107,21 @@
     "yabancilar-vatandaslik": 2
   },
   "sonuc_dagilimi": {
-    "Bozma": 667,
+    "Bozma": 749,
     "Belirtilmemiş": 628,
-    "Red": 230,
-    "Onama": 174,
-    "Kısmen Onama / Kısmen Bozma": 128,
-    "Kısmen İptal / Kısmen Red": 29,
-    "İptal": 14,
+    "Red": 267,
+    "Onama": 229,
+    "Kısmen Onama / Kısmen Bozma": 166,
+    "Kısmen İptal / Kısmen Red": 37,
+    "İptal": 15,
     "İçtihatların Birleştirilmesine": 6,
     "İdari Yargının Görevli Olduğuna": 1,
     "Adli Yargının Görevli Olduğuna": 1
   },
   "emsal_seviyesi_dagilimi": {
-    "yuksek": 896,
-    "standart": 866,
+    "standart": 1053,
+    "yuksek": 926,
     "baglayici": 95,
-    "orta": 21
+    "orta": 25
   }
 }

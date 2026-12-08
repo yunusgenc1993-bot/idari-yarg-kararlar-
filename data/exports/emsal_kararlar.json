@@ -34468,6 +34468,101 @@
     "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-1065_K-2025-1136_vddk-bulten-57-e2024-1065-k2025-.json"
   },
   {
+    "karar_id": "bedesten-danistay-1220744400",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-24",
+    "esas_no": "2024/1067",
+    "karar_no": "2025/1127",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku",
+      "cevre-enerji",
+      "idari-para-cezasi"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "idari para cezası",
+      "idari işlem",
+      "akaryakıt",
+      "sistemi",
+      "denetim",
+      "dağıtıcı",
+      "otomasyon",
+      "kayıt",
+      "belgesiz"
+    ],
+    "mevzuat_atiflari": [
+      "213 sayılı Vergi Usul Kanunu m. 3",
+      "5015 sayılı Petrol Piyasası Kanunu",
+      "5015 sayılı Petrol Piyasası Kanunu m. 7",
+      "213 sayılı Vergi Usul Kanunu"
+    ],
+    "ozet": "Değerlendirme: Danıştay Dokuzuncu Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda ka",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1220744400",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-1067_K-2025-1127_1220744400.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1220614300",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-24",
+    "esas_no": "2024/1070",
+    "karar_no": "2025/1137",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku",
+      "idari-para-cezasi",
+      "cevre-enerji"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "idari para cezası",
+      "ödeme emri",
+      "idari işlem",
+      "akaryakıt",
+      "katma",
+      "değer",
+      "vergisi",
+      "sistemi",
+      "inceleme"
+    ],
+    "mevzuat_atiflari": [
+      "7143 sayılı Vergi ve Diğer Bazı Alacakların Yeniden Yapılandırılması ile Bazı Kanunlarda",
+      "213 sayılı Vergi Usul Kanunu m. 3",
+      "5015 sayılı Petrol Piyasası Kanunu",
+      "5015 sayılı Petrol Piyasası Kanunu m. 7",
+      "213 sayılı Vergi Usul Kanunu",
+      "213 sayılı Vergi Usul Kanunu m. 19",
+      "3065 sayılı Katma Değer Vergisi Kanunu m. 1"
+    ],
+    "ozet": "Değerlendirme: Ayrıca, anılan raporda, davacı hakkında düzenlenen ... tarih ve ... sayılı Vergi İnceleme Raporu ile davacının 2016 yılının Aralık döneminden devreden katma değer vergisinin bulunmadığının tespit edildiği de dikkate alınmak suretiyle davacının beyan tablosu tekrar düzenlenmiştir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda ka",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1220614300",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-1070_K-2025-1137_1220614300.json"
+  },
+  {
     "karar_id": "danistay-yayin-danistay-vddk-bulten-58-e2025-21-k2026-1",
     "mahkeme": "Danıştay",
     "daire": "Vergi Dava Daireleri Kurulu",
@@ -35166,6 +35261,376 @@
     "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-103_K-2026-30_vddk-bulten-58-e2024-103-k2026-3.json"
   },
   {
+    "karar_id": "bedesten-danistay-1239804800",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/166",
+    "karar_no": "2026/36",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "yılında",
+      "hasılat",
+      "tespit",
+      "katma",
+      "değer",
+      "sebze",
+      "meyve",
+      "gerçek",
+      "davanın"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: Davacı adına 2012 yılının Aralık dönemi için resen tarh edilen vergi ziyaı cezalı katma değer vergisine karşı açılan davanın reddi yolunda verilen mahkeme kararına yöneltilen istinaf başvurusunun ... | Sonuç: Açıklanan nedenlerle; 1- Davalının, ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararına yönelik temyiz isteminin REDDİNE, 2- 2577 sayılı İdari Yargılama Usulü Kan",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1239804800",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-166_K-2026-36_1239804800.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1238644200",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/163",
+    "karar_no": "2026/33",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "inşaat",
+      "sahte",
+      "düzenleme",
+      "belge",
+      "çelik",
+      "iştirak",
+      "demir",
+      "ticaret",
+      "limited"
+    ],
+    "mevzuat_atiflari": [
+      "213 sayılı Vergi Usul Kanunu",
+      "213 sayılı Vergi Usul Kanunu m. 359"
+    ],
+    "ozet": "Değerlendirme: Danıştay Dördüncü Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda ka",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1238644200",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-163_K-2026-33_1238644200.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1238643800",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/262",
+    "karar_no": "2026/27",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "sahte",
+      "inşaat",
+      "düzenleme",
+      "demir",
+      "çelik",
+      "fatura",
+      "sanayi",
+      "ticaret",
+      "limited"
+    ],
+    "mevzuat_atiflari": [
+      "213 sayılı Vergi Usul Kanunu m. 359"
+    ],
+    "ozet": "Değerlendirme: Danıştay Dördüncü Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda ka",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1238643800",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-262_K-2026-27_1238643800.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1238643300",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/59",
+    "karar_no": "2026/29",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "inşaat",
+      "sahte",
+      "fatura",
+      "çelik",
+      "sanayi",
+      "ticaret",
+      "demir",
+      "limited",
+      "davacının"
+    ],
+    "mevzuat_atiflari": [],
+    "ozet": "Değerlendirme: Danıştay Dördüncü Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi...Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda karş",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1238643300",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-59_K-2026-29_1238643300.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1238603400",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/254",
+    "karar_no": "2026/28",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "dairesinin",
+      "ısrar",
+      "raporu",
+      "sanayi",
+      "ticaret",
+      "limited",
+      "şirketi",
+      "tekniği",
+      "cezalı"
+    ],
+    "mevzuat_atiflari": [],
+    "ozet": "Değerlendirme: Danıştay Üçüncü Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ...Vergi Dava Dairesinin... tarih ve E:...ve K:...sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda karş",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1238603400",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-254_K-2026-28_1238603400.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1238603000",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/167",
+    "karar_no": "2026/37",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "yılında",
+      "hasılat",
+      "tespit",
+      "sebze",
+      "meyve",
+      "gerçek",
+      "dönem",
+      "kayıt",
+      "dışı"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: Vergi Dava Dairesinin... tarih ve E:..., K:... sayılı ısrar kararına yöneltilen temyiz istemi Danıştay Vergi Dava Daireleri Kurulunun 28/01/2026 tarih ve E:2024/141, K:2025/35 sayılı kararıyla reddedilerek anılan ısrar kararı onanmıştır. | Sonuç: Açıklanan nedenlerle; 1- Davalının, ... Bölge İdare Mahkemesi... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararına yönelik temyiz isteminin REDDİNE, 2- 2577 sayılı İdari Yargılama Usulü Kanu",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1238603000",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-167_K-2026-37_1238603000.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1238602700",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/103",
+    "karar_no": "2026/30",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "usulsüzlük",
+      "cezası",
+      "kesilen",
+      "özel",
+      "katma",
+      "değer",
+      "mükerrer",
+      "cezasının",
+      "defter"
+    ],
+    "mevzuat_atiflari": [
+      "213 sayılı Vergi Usul Kanunu",
+      "3065 sayılı Katma Değer Vergisi Kanunu",
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: Ayrıca, davacı adına defter ve belgelerini incelemeye ibraz etmemesi nedeniyle 213 sayılı Vergi Usul Kanunu'nun mükerrer 355. maddesinin birinci fıkrası uyarınca özel usulsüzlük cezası kesilmiştir. | Sonuç: Açıklanan nedenlerle; 1- Davalının, ... Bölge İdare Mahkemesi ...Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararına yönelik temyiz isteminin REDDİNE, 2- 2577 sayılı İdari Yargılama Usulü Kanu",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [
+        "Bu nedenle, temyize konu ısrar kararında sonucu itibarıyla hukuka aykırılık görülmemiştir."
+      ],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1238602700",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-103_K-2026-30_1238602700.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1238552000",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/156",
+    "karar_no": "2026/31",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "inşaat",
+      "sahte",
+      "düzenleme",
+      "belge",
+      "çelik",
+      "iştirak",
+      "demir",
+      "ticaret",
+      "limited"
+    ],
+    "mevzuat_atiflari": [
+      "213 sayılı Vergi Usul Kanunu",
+      "213 sayılı Vergi Usul Kanunu m. 359"
+    ],
+    "ozet": "Değerlendirme: Danıştay Dördüncü Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi... Vergi Dava Dairesinin... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda karş",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1238552000",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-156_K-2026-31_1238552000.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1236975700",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/215",
+    "karar_no": "2026/2",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku",
+      "sosyal-guvenlik"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "ehliyet",
+      "edilmiştir",
+      "tespit",
+      "altın",
+      "takdir",
+      "düzenlenen",
+      "fatura",
+      "mükellef",
+      "tesis"
+    ],
+    "mevzuat_atiflari": [],
+    "ozet": "Değerlendirme: Temyiz dilekçesinde ileri sürülen iddialar kararın bozulmasını gerektirecek durumda görülmemiştir. | Sonuç: Açıklanan nedenlerle; Davalının,.... Vergi Mahkemesinin...arih ve E:..., K:... sayılı ısrar kararına yönelik temyiz isteminin REDDİNE, 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1236975700",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-215_K-2026-2_1236975700.json"
+  },
+  {
     "karar_id": "bedesten-danistay-1236956700",
     "mahkeme": "Danıştay",
     "daire": "Vergi Dava Daireleri Kurulu",
@@ -35207,6 +35672,48 @@
     },
     "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1236956700",
     "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-860_K-2026-14_1236956700.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1236956200",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/168",
+    "karar_no": "2026/24",
+    "sonuc": "Onama",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "şirketi",
+      "limited",
+      "sahte",
+      "belge",
+      "ticaret",
+      "katma",
+      "değer",
+      "düzenleme",
+      "düzenlediği"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 49",
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: Limited Şirketi ve ...'nun düzenlediği faturalardan kaynaklanan kısmına ilişkin hüküm fıkrası yönünden yapılan inceleme: Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı halinde mümkündür. | Sonuç: Açıklanan nedenlerle; 1-... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:... K... sayılı ısrar kararının, cezalı tarhiyatların ..., ... Dış Ticaret Limited Şirketi, ..., ... Limited Şirketi, .",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1236956200",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-168_K-2026-24_1236956200.json"
   },
   {
     "karar_id": "bedesten-danistay-1236955200",
@@ -35383,6 +35890,47 @@
     },
     "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1236921600",
     "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-1103_K-2026-15_1236921600.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1236921200",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2024/100",
+    "karar_no": "2026/18",
+    "sonuc": "Red",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "ödeme emri",
+      "vergi",
+      "takip",
+      "numaralı",
+      "şirketin",
+      "istinaf",
+      "emirlerinin",
+      "emrinin",
+      "davanın",
+      "adresinde"
+    ],
+    "mevzuat_atiflari": [
+      "2577 sayılı İdari Yargılama Usulü Kanunu m. 50"
+    ],
+    "ozet": "Değerlendirme: Temyiz dilekçesinde ileri sürülen iddialar kararın bozulmasını gerektirecek durumda görülmemiştir. | Sonuç: Açıklanan nedenlerle; 1-Davalının, ... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin... tarih ve E:... K:...sayılı ısrar kararına yönelik temyiz isteminin REDDİNE, 2-2577 sayılı İdari Yargılama Usulü Kanunu'",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1236921200",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-100_K-2026-18_1236921200.json"
   },
   {
     "karar_id": "bedesten-danistay-1236015000",
@@ -35772,6 +36320,86 @@
     },
     "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1226765800",
     "dosya_yolu": "kararlar/danistay/vddk/2026/E-2024-128_K-2026-32_1226765800.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1226619000",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2025/23",
+    "karar_no": "2026/3",
+    "sonuc": "Belirtilmemiş",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi",
+      "daireleri",
+      "kurulunun",
+      "aykırılığın",
+      "kaydının",
+      "konu",
+      "istanbul",
+      "bölge",
+      "başkanlar",
+      "kararıyla"
+    ],
+    "mevzuat_atiflari": [],
+    "ozet": "\"İçtihat Metni\" T.C.\nD A N I Ş T A Y\nVERGİ DAVA DAİRELERİ KURULU\nEsas No : 2025/23\nKarar No : 2026/3 İncelemeye konu, İstanbul Bölge İdare Mahkemesi Başkanlar Kurulunun 26/06/2025 tarih ve E:2025/32, K:2025/32 sayılı kararıyla yapılan aykırılığın giderilmesi istemine ilişkin başvurunun konusu ve istem sonucunun, Danıştay Vergi Dava Daireleri Kurulunun E:2025/21 sayılı dosyasındaki aykırılığın giderilmesi istemine konu İstanbul Bölge İdare Mahkemesi Başkanlar Kurulunun 26/06/2025 tarih ve E:2025/31, K:2025/31 sayılı kararıyla aynı doğrultuda olduğu anlaşılmıştır.\nAnılan başvurunun incelenmesine yönelik Danıştay Ve",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)",
+        "Aykırılığın Giderilmesi niteliğinde emsal karar"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1226619000",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-23_K-2026-3_1226619000.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1226618900",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2026,
+    "karar_tarihi": "2026-01-28",
+    "esas_no": "2025/22",
+    "karar_no": "2026/2",
+    "sonuc": "Belirtilmemiş",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "vergi",
+      "daireleri",
+      "kurulunun",
+      "aykırılığın",
+      "kaydının",
+      "konu",
+      "istanbul",
+      "bölge",
+      "başkanlar",
+      "kararıyla"
+    ],
+    "mevzuat_atiflari": [],
+    "ozet": "\"İçtihat Metni\" T.C.\nD A N I Ş T A Y\nVERGİ DAVA DAİRELERİ KURULU\nEsas No : 2025/22\nKarar No : 2026/2 İncelemeye konu, İstanbul Bölge İdare Mahkemesi Başkanlar Kurulunun 26/06/2025 tarih ve E:2025/36, K:2025/36 sayılı kararıyla yapılan aykırılığın giderilmesi istemine ilişkin başvurunun konusu ve istem sonucunun, Danıştay Vergi Dava Daireleri Kurulunun E:2025/21 sayılı dosyasındaki aykırılığın giderilmesi istemine konu İstanbul Bölge İdare Mahkemesi Başkanlar Kurulunun 26/06/2025 tarih ve E:2025/31, K:2025/31 sayılı kararıyla aynı doğrultuda olduğu anlaşılmıştır.\nAnılan başvurunun incelenmesine yönelik Danıştay Ve",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)",
+        "Aykırılığın Giderilmesi niteliğinde emsal karar"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1226618900",
+    "dosya_yolu": "kararlar/danistay/vddk/2026/E-2025-22_K-2026-2_1226618900.json"
   },
   {
     "karar_id": "bedesten-danistay-1220894800",

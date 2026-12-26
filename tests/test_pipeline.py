@@ -304,4 +304,56 @@ def test_github_safe_jsonl_sharding_and_crawler_state(tmp_path: Path) -> None:
     assert reloaded["pages"]["D3::vergi"] == 7
 
 
+async def test_timed_crawler_preserves_cursors_on_bedesten_api_error(
+    tmp_path: Path, monkeypatch
+) -> None:
+    from idari_yargi import timed_crawler
+
+    state_file = tmp_path / "data/state/vergi_crawler_state.json"
+    timed_crawler.save_crawler_state(
+        state_file,
+        {
+            "stream_index": 0,
+            "pages": {"VDDK::vergi": 21, "D3::vergi": 21},
+            "total_collected": 1350,
+        },
+    )
+
+    class FailingBedestenCollector:
+        def __init__(self, request_delay_s: float = 3.8) -> None:
+            self.request_delay_s = request_delay_s
+
+        async def __aenter__(self) -> "FailingBedestenCollector":
+            return self
+
+        async def __aexit__(self, *args: object) -> None:
+            return None
+
+        async def search_page(self, **kwargs: object) -> dict:
+            return {
+                "data": None,
+                "metadata": {
+                    "FMTY": "ERROR",
+                    "FMTE": "emsal-karar-service null",
+                },
+            }
+
+    monkeypatch.setattr(timed_crawler, "BedestenDanistayCollector", FailingBedestenCollector)
+
+    result = await timed_crawler.run_timed_tax_crawl(
+        data_dir=tmp_path / "data",
+        duration_minutes=1.0,
+        delay_s=0.0,
+    )
+    assert result["durum"] == "api_hatasi_durduruldu"
+    assert result["eklenen_karar"] == 0
+    assert len(result["uyarilar"]) >= 5
+
+    # Kesinti sırasında sayfa imleçleri 1'e sıfırlanmamalı
+    st_after = timed_crawler.load_crawler_state(state_file)
+    assert st_after["pages"]["VDDK::vergi"] == 21
+    assert st_after["pages"]["D3::vergi"] == 21
+
+
+
 

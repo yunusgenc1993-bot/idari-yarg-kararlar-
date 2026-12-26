@@ -197,7 +197,7 @@ def collect_vergi_sureli_cmd(
         for w in res["uyarilar"][:5]:
             console.print(f"  [yellow]Uyarı:[/yellow] {w}")
 
-    if not no_export:
+    if not no_export and res["eklenen_karar"] > 0:
         summary = export_all_datasets(DecisionRepository(data_dir))
         console.print(
             f"[bold cyan]Veri setleri güncellendi:[/bold cyan] "

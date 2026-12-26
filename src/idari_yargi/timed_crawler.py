@@ -90,6 +90,7 @@ async def run_timed_tax_crawl(
     by_chamber: Counter[str] = Counter()
     warnings: List[str] = []
     consecutive_429 = 0
+    consecutive_api_errors = 0
 
     async with BedestenDanistayCollector(request_delay_s=delay_s) as collector:
         while time.monotonic() < deadline:
@@ -137,7 +138,27 @@ async def run_timed_tax_crawl(
                     warnings.append(f"{chamber} sayfa {page} arama hatası: {exc}")
                     break
 
-                data_block = result.get("data") or {}
+                metadata = result.get("metadata") or {}
+                raw_data = result.get("data")
+                if metadata.get("FMTY") == "ERROR" or not isinstance(raw_data, dict):
+                    consecutive_api_errors += 1
+                    err_msg = metadata.get("FMTE") or metadata.get("FMU") or "Bedesten bos/hatali yanit"
+                    warnings.append(f"{chamber} sayfa {page} API hatası: {err_msg}")
+                    # Kesinti/bakım sırasında sayfa imlecini 1'e sıfırlama!
+                    if consecutive_api_errors >= 5:
+                        if added > 0:
+                            save_crawler_state(state_path, state)
+                        return {
+                            "eklenen_karar": added,
+                            "gecen_saniye": round(time.monotonic() - start_mono, 1),
+                            "daire_dagilimi": dict(by_chamber),
+                            "uyarilar": warnings,
+                            "durum": "api_hatasi_durduruldu",
+                        }
+                    break
+
+                consecutive_api_errors = 0
+                data_block = raw_data
                 items = data_block.get("emsalKararList") or []
                 total = int(data_block.get("total") or 0)
 
@@ -218,9 +239,10 @@ async def run_timed_tax_crawl(
                 state["pages"][skey] = page
                 save_crawler_state(state_path, state)
 
-            # Bir sonraki daire/konu akışına geç
+            # Bir sonraki daire/konu akışına geç (API kesintisi yoksa durumu kaydet)
             state["stream_index"] = (idx + 1) % len(TAX_CRAWL_STREAMS)
-            save_crawler_state(state_path, state)
+            if consecutive_api_errors == 0:
+                save_crawler_state(state_path, state)
 
     return {
         "eklenen_karar": added,

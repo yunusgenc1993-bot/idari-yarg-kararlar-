@@ -5746,6 +5746,59 @@
     "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-431_K-2025-463_dkd-s20-vddk-e2024-431-k2025-463.json"
   },
   {
+    "karar_id": "bedesten-danistay-1210898600",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-03",
+    "esas_no": "2024/763",
+    "karar_no": "2025/1043",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku",
+      "tam-yargi-tazminat"
+    ],
+    "anahtar_kelimeler": [
+      "vergi ziyaı",
+      "kamu yararı",
+      "mülkiyet hakkı",
+      "faiz",
+      "tahsil",
+      "faizi",
+      "tecil",
+      "hesaplanacak",
+      "faizin",
+      "hüküm"
+    ],
+    "mevzuat_atiflari": [
+      "213 sayılı Vergi Usul Kanunu m. 112",
+      "3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun",
+      "6098 sayılı Türk Borçlar Kanunu m. 121",
+      "3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un m. 2",
+      "3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un m. 3",
+      "6102 sayılı Türk Ticaret Kanunu m. 8",
+      "Anayasa m. 125"
+    ],
+    "ozet": "Değerlendirme: Vergi Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla geçici vergi yönünden kabul edilmiş, kurumlar vergisi ve vergi ziyaı cezaları yönünden reddedilmiştir. | Sonuç: Açıklanan nedenlerle; 1-Davalının temyiz isteminin KABULÜNE, 2-... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3-Yeniden verilecek kararda karşıl",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 94,
+      "emsal_vurgulari": [
+        "Bununla birlikte kamu hukuku ve daha özelde vergi hukukunda özel bir düzenlemenin bulunmadığı durumlarda özel hukukun biçim ve kavramlarının uygun düştüğü ölçüde ilke olarak kabul edilmesi gerekmektedir.",
+        "Özel hukukta dahi belli şartlar altında tatbik alanı bulabilecek nitelikte olan faize faiz yürütülmesi kavramının, belirli ve öngörülebilir nitelikte bir yasal düzenlemeyle şartları belirlenmeksizin vergi hukukunda geçerli ve uygulanabilir nitelikte kabul edilmesinin kamu yararı ile bağdaşan bir yönü bulunmamaktadır."
+      ],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)",
+        "Anayasa Mahkemesi içtihadına atıf içeriyor",
+        "Genel hukuk ilkesi ortaya koyuyor"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210898600",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-763_K-2025-1043_1210898600.json"
+  },
+  {
     "karar_id": "bedesten-danistay-1221042100",
     "mahkeme": "Danıştay",
     "daire": "Vergi Dava Daireleri Kurulu",
@@ -11131,6 +11184,97 @@
     },
     "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210492100",
     "dosya_yolu": "kararlar/danistay/vddk/2025/E-2025-540_K-2025-1001_1210492100.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1210201600",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-03",
+    "esas_no": "2025/1",
+    "karar_no": "2025/986",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku",
+      "yurutmenin-durdurulmasi"
+    ],
+    "anahtar_kelimeler": [
+      "yürütmenin durdurulması",
+      "gümrük",
+      "geri",
+      "vergi",
+      "kıymet",
+      "gözetim",
+      "maddesinin",
+      "numaralı",
+      "eşyanın",
+      "kıymetinin"
+    ],
+    "mevzuat_atiflari": [
+      "4458 sayılı Gümrük Kanunu m. 211",
+      "4458 sayılı Gümrük Kanunu",
+      "1615 sayılı Gümrük Kanunu m. 87",
+      "4458 sayılı Gümrük Kanunu m. 216"
+    ],
+    "ozet": "Değerlendirme: i. ... tarih ve ... sayılı beyannamenin (1) numaralı kaleminde yer alan eşya yönünden: Davaya konu olan işlemde iadesi istenen vergilerin gözetim kıymet uygulamasına tabi olmayan eşyalardan kaynaklandığı belirtilmiştir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda ka",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 88,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)",
+        "Emsal karar değerlendirmesi içeriyor"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210201600",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2025-1_K-2025-986_1210201600.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1210200000",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-03",
+    "esas_no": "2025/486",
+    "karar_no": "2025/1000",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku",
+      "yurutmenin-durdurulmasi"
+    ],
+    "anahtar_kelimeler": [
+      "yürütmenin durdurulması",
+      "gümrük",
+      "kıymet",
+      "vergi",
+      "eşyanın",
+      "konu",
+      "referans",
+      "geri",
+      "gözetim",
+      "kıymeti"
+    ],
+    "mevzuat_atiflari": [
+      "4458 sayılı Gümrük Kanunu m. 211",
+      "4458 sayılı Gümrük Kanunu m. 216",
+      "4458 sayılı Gümrük Kanunu"
+    ],
+    "ozet": "Değerlendirme: Danıştay Yedinci Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:...sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda kar",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 88,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)",
+        "Emsal karar değerlendirmesi içeriyor"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210200000",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2025-486_K-2025-1000_1210200000.json"
   },
   {
     "karar_id": "bedesten-danistay-1230399600",
@@ -37231,6 +37375,317 @@
     },
     "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210491800",
     "dosya_yolu": "kararlar/danistay/vddk/2025/E-2025-736_K-2025-976_1210491800.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1210201800",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-03",
+    "esas_no": "2025/698",
+    "karar_no": "2025/974",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "gümrük",
+      "geri",
+      "vergi",
+      "kıymet",
+      "gözetim",
+      "maddesinin",
+      "tahakkuk",
+      "tahsil",
+      "kıymetinin",
+      "inceleme"
+    ],
+    "mevzuat_atiflari": [
+      "4458 sayılı Gümrük Kanunu m. 211",
+      "1615 sayılı Gümrük Kanunu m. 87",
+      "4458 sayılı Gümrük Kanunu m. 216",
+      "4458 sayılı Gümrük Kanunu"
+    ],
+    "ozet": "Değerlendirme: Danıştay Yedinci Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda ka",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210201800",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2025-698_K-2025-974_1210201800.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1210201400",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-03",
+    "esas_no": "2024/1093",
+    "karar_no": "2025/965",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "gümrük",
+      "geri",
+      "kıymetinin",
+      "satış",
+      "eşyanın",
+      "gözetim",
+      "vergi",
+      "tahsil",
+      "tahakkuk",
+      "ısrar"
+    ],
+    "mevzuat_atiflari": [
+      "4458 sayılı Gümrük Kanunu m. 211",
+      "1615 sayılı Gümrük Kanunu m. 87",
+      "4458 sayılı Gümrük Kanunu m. 216",
+      "4458 sayılı Gümrük Kanunu"
+    ],
+    "ozet": "Değerlendirme: Danıştay Yedinci Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda ka",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210201400",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-1093_K-2025-965_1210201400.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1210201300",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-03",
+    "esas_no": "2024/970",
+    "karar_no": "2025/995",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku",
+      "yurutmenin-durdurulmasi"
+    ],
+    "anahtar_kelimeler": [
+      "yürütmenin durdurulması",
+      "gözetim",
+      "gümrük",
+      "geri",
+      "kıymet",
+      "vergi",
+      "hüküm",
+      "reddine",
+      "vergilerin",
+      "belirlenen"
+    ],
+    "mevzuat_atiflari": [
+      "4458 sayılı Gümrük Kanunu m. 211",
+      "1615 sayılı Gümrük Kanunu m. 87",
+      "4458 sayılı Gümrük Kanunu m. 216",
+      "4458 sayılı Gümrük Kanunu"
+    ],
+    "ozet": "Değerlendirme: Danıştay Yedinci Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda kar",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210201300",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-970_K-2025-995_1210201300.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1210201000",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-03",
+    "esas_no": "2024/1100",
+    "karar_no": "2025/992",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku"
+    ],
+    "anahtar_kelimeler": [
+      "gümrük",
+      "gözetim",
+      "vergi",
+      "geri",
+      "tahsil",
+      "anılan",
+      "kıymet",
+      "ısrar",
+      "belirlenen",
+      "kıymeti"
+    ],
+    "mevzuat_atiflari": [
+      "4458 sayılı Gümrük Kanunu m. 211",
+      "1615 sayılı Gümrük Kanunu m. 87",
+      "4458 sayılı Gümrük Kanunu m. 216",
+      "4458 sayılı Gümrük Kanunu"
+    ],
+    "ozet": "Değerlendirme: Danıştay Yedinci Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi... Vergi Dava Dairesinin ... tarih ve E:..., K:...sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda karş",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210201000",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-1100_K-2025-992_1210201000.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1210199800",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-03",
+    "esas_no": "2024/993",
+    "karar_no": "2025/999",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku",
+      "yurutmenin-durdurulmasi"
+    ],
+    "anahtar_kelimeler": [
+      "yürütmenin durdurulması",
+      "gözetim",
+      "gümrük",
+      "kıymet",
+      "vergi",
+      "geri",
+      "hüküm",
+      "reddine",
+      "vergilerin",
+      "kıymeti"
+    ],
+    "mevzuat_atiflari": [
+      "4458 sayılı Gümrük Kanunu m. 211",
+      "4458 sayılı Gümrük Kanunu m. 216",
+      "4458 sayılı Gümrük Kanunu"
+    ],
+    "ozet": "Değerlendirme: Danıştay Yedinci Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda ka",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210199800",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-993_K-2025-999_1210199800.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1210199700",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-03",
+    "esas_no": "2024/980",
+    "karar_no": "2025/997",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku",
+      "yurutmenin-durdurulmasi"
+    ],
+    "anahtar_kelimeler": [
+      "yürütmenin durdurulması",
+      "gümrük",
+      "gözetim",
+      "vergi",
+      "geri",
+      "tahsil",
+      "anılan",
+      "kıymet",
+      "ısrar",
+      "belirlenen"
+    ],
+    "mevzuat_atiflari": [
+      "4458 sayılı Gümrük Kanunu m. 211",
+      "1615 sayılı Gümrük Kanunu m. 87",
+      "4458 sayılı Gümrük Kanunu m. 216",
+      "4458 sayılı Gümrük Kanunu"
+    ],
+    "ozet": "Değerlendirme: Danıştay Yedinci Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi ...Vergi Dava Dairesinin... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda karş",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210199700",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-980_K-2025-997_1210199700.json"
+  },
+  {
+    "karar_id": "bedesten-danistay-1210198100",
+    "mahkeme": "Danıştay",
+    "daire": "Vergi Dava Daireleri Kurulu",
+    "daire_kodu": "VDDK",
+    "yil": 2025,
+    "karar_tarihi": "2025-12-03",
+    "esas_no": "2024/969",
+    "karar_no": "2025/994",
+    "sonuc": "Bozma",
+    "konular": [
+      "vergi-hukuku",
+      "yurutmenin-durdurulmasi"
+    ],
+    "anahtar_kelimeler": [
+      "yürütmenin durdurulması",
+      "gümrük",
+      "vergi",
+      "geri",
+      "gözetim",
+      "tahsil",
+      "kıymet",
+      "ısrar",
+      "belirlenen",
+      "kıymeti"
+    ],
+    "mevzuat_atiflari": [
+      "4458 sayılı Gümrük Kanunu m. 211",
+      "1615 sayılı Gümrük Kanunu m. 87",
+      "4458 sayılı Gümrük Kanunu m. 216",
+      "4458 sayılı Gümrük Kanunu"
+    ],
+    "ozet": "Değerlendirme: Danıştay Yedinci Dairesinin yukarıda yer verilen kararının dayandığı aynı hukuksal nedenler ve gerekçeyle ısrar kararının bozulması gerekmektedir. | Sonuç: Açıklanan nedenlerle; 1- Davalının temyiz isteminin KABULÜNE, 2- ... Bölge İdare Mahkemesi... Vergi Dava Dairesinin... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA, 3- Yeniden verilecek kararda karş",
+    "emsal": {
+      "emsal_mi": true,
+      "emsal_seviyesi": "yuksek",
+      "emsal_skoru": 82,
+      "emsal_vurgulari": [],
+      "nedenler": [
+        "Danıştay üst kurul kararı (VDDK)"
+      ]
+    },
+    "kaynak_url": "https://mevzuat.adalet.gov.tr/ictihat/1210198100",
+    "dosya_yolu": "kararlar/danistay/vddk/2025/E-2024-969_K-2025-994_1210198100.json"
   },
   {
     "karar_id": "bedesten-danistay-1208027700",
